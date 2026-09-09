@@ -4,6 +4,7 @@ import { Container } from "../ui/Container";
 import { Reveal } from "../ui/Reveal";
 import { ServiceCard } from "./ServiceCard";
 import { NfcPlaque } from "./NfcPlaque";
+import { NewsletterOffer } from "./NewsletterOffer";
 import {
   SERVICES,
   EXTRA_SERVICES,
@@ -139,6 +140,8 @@ export function Pricing() {
                 )}
 
                 <NfcPlaque />
+
+                <NewsletterOffer />
 
                 {MODIFICATIONS.length > 0 && (
                   <div

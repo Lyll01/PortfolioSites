@@ -11,7 +11,7 @@ import { FAQ_ITEMS } from "../data/faq";
 const TITLE =
   "Tarifs création de site internet — à partir de 389 € · Toulouse";
 const DESCRIPTION =
-  "Tarifs clairs et sans surprise : site one-page à 389 €, site vitrine 4 à 6 pages à 749 €, refonte dès 449 €, fiche Google Business à 99 € et abonnement de référencement dès 15 €/mois. Hébergement et HTTPS offerts.";
+  "Tarifs clairs et sans surprise : site one-page à 389 €, site vitrine 4 à 6 pages à 749 €, refonte dès 449 €, fiche Google Business à 99 €, newsletter Brevo à 139 € et abonnement de référencement dès 15 €/mois. Hébergement et HTTPS offerts.";
 
 export const metadata: Metadata = {
   title: TITLE,

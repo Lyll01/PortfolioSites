@@ -9,6 +9,7 @@ import {
   EXTRA_SERVICES,
   RECURRING_PLANS,
   NFC_REVIEW_PLAQUE,
+  NEWSLETTER_BREVO,
 } from "@/app/data/services";
 
 /**
@@ -27,6 +28,11 @@ export function Services() {
     {
       label: `${NFC_REVIEW_PLAQUE.name} ${NFC_REVIEW_PLAQUE.italic}`,
       price: NFC_REVIEW_PLAQUE.price,
+      highlight: false,
+    },
+    {
+      label: `${NEWSLETTER_BREVO.name} ${NEWSLETTER_BREVO.italic}`,
+      price: NEWSLETTER_BREVO.price,
       highlight: true,
     },
     ...RECURRING_PLANS.filter((p) => p.featured).map((p) => ({
@@ -113,8 +119,9 @@ export function Services() {
                 </ul>
                 <p className="mt-5 text-sm text-cream/55">
                   Refonte, fiche Google Business, plaque NFC pour collecter des
-                  avis, modifications à l&apos;acte et abonnements de
-                  référencement : tout est détaillé, prix compris.
+                  avis, newsletter clé en main, modifications à l&apos;acte et
+                  abonnements de référencement : tout est détaillé, prix
+                  compris.
                 </p>
               </div>
 

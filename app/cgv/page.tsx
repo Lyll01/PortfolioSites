@@ -79,8 +79,10 @@ export default function CgvPage() {
               l&apos;article&nbsp;8), prestations
               complémentaires (refonte de site à partir de 449&nbsp;€, fiche
               Google Business Profile 99&nbsp;€ lorsqu&apos;elle est souscrite
-              seule) et grille de modifications ponctuelles (10&nbsp;€,
-              20&nbsp;€ ou 40&nbsp;€ selon la nature de la demande, tarifs
+              seule, plaque NFC d&apos;avis Google 39&nbsp;€, mise en place
+              d&apos;une newsletter Brevo 139&nbsp;€) et grille de
+              modifications ponctuelles (10&nbsp;€, 20&nbsp;€ ou 40&nbsp;€
+              selon la nature de la demande, tarifs
               réduits de moitié pour les Clients abonnés). Les prix sont
               indiqués en euros et susceptibles de révision ; le tarif
               applicable est celui en vigueur à la date de la commande.

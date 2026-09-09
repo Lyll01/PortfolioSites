@@ -17,6 +17,8 @@ export const PROJECT_TYPES: SelectItem[] = [
     options: [
       { value: "refonte", label: "Refonte de site — à partir de 449 €" },
       { value: "google-business", label: "Fiche Google Business & Maps — 99 €" },
+      { value: "plaque-nfc", label: "Plaque NFC avis Google — 39 €" },
+      { value: "newsletter", label: "Newsletter Brevo — 139 €" },
       { value: "modifications", label: "Modifications ponctuelles (10 / 20 / 40 €)" },
     ],
   },

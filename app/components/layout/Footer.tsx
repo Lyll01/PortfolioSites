@@ -10,6 +10,7 @@ const OFFERS = [
   { label: "Refonte", href: "/tarifs#offre-refonte" },
   { label: "Référencement local", href: "/tarifs#offre-referencement" },
   { label: "Plaque NFC avis Google", href: "/tarifs#plaque-nfc" },
+  { label: "Newsletter Brevo", href: "/tarifs#newsletter-brevo" },
   { label: "Modifications", href: "/tarifs#offre-modifications" },
   { label: "Questions fréquentes", href: "/tarifs#faq" },
 ];

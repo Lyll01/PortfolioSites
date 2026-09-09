@@ -67,6 +67,7 @@ export default function HomePage() {
             knowsAbout: [
               "Création de site internet",
               "Plaque NFC avis Google",
+              "Newsletter et emailing Brevo",
               "Site web sur-mesure",
               "Site internet pas cher",
               "Référencement Google local (SEO)",
@@ -109,6 +110,14 @@ export default function HomePage() {
                   description:
                     "Plaque acrylique NFC programmée sur votre fiche Google Business : le client pose son téléphone et la page d'avis s'ouvre. Livrée configurée, sans abonnement.",
                   price: "39",
+                  priceCurrency: "EUR",
+                },
+                {
+                  "@type": "Offer",
+                  name: "Newsletter Brevo — Mise en place",
+                  description:
+                    "Compte Brevo à votre nom, formulaire d'inscription intégré au site et protégé des robots, modèle d'email à vos couleurs et authentification SPF, DKIM et DMARC. Double opt-in conforme RGPD, sans abonnement.",
+                  price: "139",
                   priceCurrency: "EUR",
                 },
                 {

@@ -198,7 +198,8 @@ export const RECURRING_PLANS: RecurringPlan[] = [
   },
 ];
 
-// Produit physique mis en avant sur /tarifs (bloc dédié, pas une simple carte)
+// Prestations mises en avant sur /tarifs : bloc dédié, pas une simple carte
+// (plaque NFC, newsletter Brevo).
 export type FeaturedProduct = {
   name: string;
   italic: string;
@@ -240,4 +241,38 @@ export const NFC_REVIEW_PLAQUE: FeaturedProduct = {
     "Reprogrammable si votre fiche évolue",
   ],
   note: "Nécessite une fiche Google Business active. Vous n'en avez pas ? Nous la créons et l'optimisons pour 99 € — offerte avec les abonnements de référencement.",
+};
+
+export const NEWSLETTER_BREVO: FeaturedProduct = {
+  name: "Newsletter",
+  italic: "Brevo",
+  tagline: "À LA CARTE · EMAILING",
+  price: "139 €",
+  priceNote: "Mise en place unique · sans abonnement",
+  intro:
+    "Sur les réseaux sociaux, votre audience ne vous appartient pas : l'algorithme décide qui vous lit. Une liste d'emails, elle, est à vous. On met tout en place — compte Brevo, formulaire d'inscription sur votre site, modèle d'email à vos couleurs, réglages techniques pour arriver en boîte de réception. Ensuite, vous écrivez et vous envoyez quand vous le voulez.",
+  benefits: [
+    {
+      title: "Un canal qui vous appartient",
+      text: "Vos clients s'inscrivent depuis votre site. Vous les contactez directement, sans dépendre d'une plateforme ni payer pour être vu.",
+    },
+    {
+      title: "Vos emails arrivent vraiment",
+      text: "SPF, DKIM et DMARC configurés sur votre domaine, expéditeur à votre nom, formulaire protégé des robots : une liste propre, et des envois qui atterrissent en boîte de réception plutôt qu'en spam.",
+    },
+    {
+      title: "Conforme dès le départ",
+      text: "Double opt-in, preuve du consentement et désinscription en un clic : le volet RGPD est traité à l'installation, pas après coup.",
+    },
+  ],
+  included: [
+    "Compte Brevo créé et paramétré à votre nom",
+    "Formulaire d'inscription intégré à votre site",
+    "Protection anti-robots : honeypot et captcha invisible",
+    "Modèle d'email repris de votre identité visuelle",
+    "SPF, DKIM et DMARC configurés sur votre domaine",
+    "Double opt-in et désinscription conformes RGPD",
+    "Prise en main pour envoyer votre première campagne",
+  ],
+  note: "Mise en place uniquement : la rédaction et l'envoi de vos campagnes restent de votre côté. Le compte reste votre propriété, et la formule gratuite de Brevo suffit à la plupart de nos clients.",
 };
