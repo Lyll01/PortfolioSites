@@ -160,13 +160,13 @@ export const MODIFICATIONS: Modification[] = [
 export const MODIFICATIONS_NOTE =
   "Abonnés : −30 % sur les modifications (texte 10,50 €, visuelle 17,50 €, importante 35 €). Les demandes complexes ou hors forfait peuvent faire l'objet d'un devis complémentaire.";
 
-// Abonnements mensuels de référencement (le 2e temps de l'offre)
+// Abonnements mensuels Essentiel et Visibilité locale (le 2e temps de l'offre)
 export type RecurringPlan = {
   name: string;
   italic: string;
   tagline: string;
   price: string;
-  /** Durée d'engagement affichée sous le prix (ex. "Engagement 3 mois minimum"). */
+  /** Durée d'engagement affichée sous le prix (ex. "Engagement 6 mois minimum"). */
   commitment?: string;
   included: string[];
   excluded?: string[];

@@ -58,7 +58,7 @@ export const CASES: Case[] = [
     italic: "Google Business",
     description:
       "Une artisane qui voulait sortir des annuaires. Site simple, rapide, design soigné, et un travail de référencement local autour de Toulouse pour transformer chaque recherche en appel.",
-    services: ["Pack Starter", "Référencement confort", "Google Business"],
+    services: ["Pack Starter", "Visibilité locale", "Fiche Google Business"],
     results: [
   {
     label: "Nouveau clients",

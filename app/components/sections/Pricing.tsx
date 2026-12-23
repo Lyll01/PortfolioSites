@@ -61,7 +61,7 @@ export function Pricing() {
             ))}
           </div>
 
-          {/* Hosting banner — offert avec tous les packs */}
+          {/* Hosting banner — offert 1 an avec tous les packs */}
           <Reveal>
             <aside
               className="mt-10 flex flex-col gap-5 border border-vermillion/30 bg-vermillion/5 p-6 lg:mt-12 lg:flex-row lg:items-center lg:gap-8 lg:p-7"
@@ -73,7 +73,7 @@ export function Pricing() {
                 </span>
                 <div>
                   <p className="mono-label !text-vermillion">
-                    Offert avec tous les packs
+                    Offert 1 an avec tous les packs
                   </p>
                   <p className="font-display mt-1 text-xl text-cream lg:text-2xl">
                     Hébergement offert 1 an
@@ -193,7 +193,7 @@ export function Pricing() {
         </Reveal>
 
         {/* =========================================================== */}
-        {/* PARTIE 02 — RÉFÉRENCEMENT MENSUEL (abonnement)              */}
+        {/* PARTIE 02 — ABONNEMENTS MENSUELS (Essentiel, Visibilité)  */}
         {/* =========================================================== */}
         <div id="offre-maintenance" className="mt-16 scroll-mt-20 lg:mt-20">
           <Reveal>

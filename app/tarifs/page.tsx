@@ -33,7 +33,7 @@ export default function TarifsPage() {
       <Header />
       <main>
         <PageHero
-          eyebrow="TARIFS · CRÉATION & RÉFÉRENCEMENT"
+          eyebrow="TARIFS · CRÉATION & ABONNEMENTS"
           title={
             <>
               Des prix{" "}

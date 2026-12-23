@@ -8,7 +8,7 @@ import { GTM_ID } from "../analytics/consent";
 const OFFERS = [
   { label: "Création de sites", href: "/tarifs#offre-creation" },
   { label: "Refonte", href: "/tarifs#offre-refonte" },
-  { label: "Référencement local", href: "/tarifs#offre-referencement" },
+  { label: "Abonnements mensuels", href: "/tarifs#offre-referencement" },
   { label: "Plaque NFC avis Google", href: "/tarifs#plaque-nfc" },
   { label: "Newsletter Brevo", href: "/tarifs#newsletter-brevo" },
   { label: "Modifications", href: "/tarifs#offre-modifications" },
