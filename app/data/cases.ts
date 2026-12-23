@@ -28,7 +28,7 @@ export const CASES: Case[] = [
     italic: "local",
     description:
       "Un festival qui n'avait pas de site web a vu sa visibilité et sa crédibilité grandir grâce à un site sur-mesure dans leur univers, et un référencement dans toute la région pour attirer de nouveaux festivaliers.",
-    services: ["Pack Business", "Référencement & Croissance web", "Option: Newsletter"],
+    services: ["Pack Business", "Visibilité locale", "Option: Newsletter"],
     results: [
   {
     label: "Visites du site",
