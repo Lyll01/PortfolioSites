@@ -13,20 +13,19 @@ export function Testimonials() {
           eyebrow="ILS EN PARLENT MIEUX QUE MOI"
           title={
             <>
-              Quelques{" "}
-              <em className="italic-display">chiffres</em> et témoignages.
+              Quelques <em className="italic-display">témoignages</em>.
             </>
           }
           theme="dark"
         />
 
         {/* Stats */}
-        <dl className="mt-16 grid grid-cols-2 gap-8 border-y border-cream/15 py-12 lg:mt-24 lg:grid-cols-4 lg:gap-12 lg:py-16">
+        <dl className="mt-16 flex flex-col gap-8 border-y border-cream/15 py-8 lg:mt-24 lg:py-10">
           {STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 80}>
-              <div>
+              <div className="flex items-center justify-between gap-6">
                 <dt className="mono-label !text-cream/60">{s.label}</dt>
-                <dd className="font-display mt-3 text-5xl text-cream lg:text-7xl">
+                <dd className="font-display shrink-0 text-4xl text-cream lg:text-6xl">
                   {s.value}
                 </dd>
               </div>

@@ -4,8 +4,11 @@ export type Stat = {
 };
 
 export const STATS: Stat[] = [
-  { value: "+5", label: "sites livrés depuis 2025" },
-  { value: "+600%", label: "trafic SEO moyen après 6 mois" },
+  {
+    value: "5 à 7",
+    label:
+      "nouveaux clients par mois pour Cathy, coiffeuse à domicile (1 à 2 avant le site)",
+  },
   { value: "< 48h", label: "temps de réponse moyen" },
 ];
 
