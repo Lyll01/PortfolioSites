@@ -70,20 +70,23 @@ export default function CgvPage() {
             <p>
               Les prestations et leurs tarifs sont détaillés dans les offres en
               vigueur du Prestataire : formules de création de site (Starter
-              389&nbsp;€, Business 749&nbsp;€, ou Sur mesure), incluant
+              349&nbsp;€, Business 749&nbsp;€, ou Sur mesure), incluant
               l&apos;hébergement et le certificat SSL (HTTPS) sans frais
-              supplémentaire, abonnements mensuels de référencement
-              (Référencement Confort 15&nbsp;€&nbsp;/&nbsp;mois, Référencement
-              &amp; Croissance web 39&nbsp;€&nbsp;/&nbsp;mois, tous deux soumis
-              à l&apos;engagement minimal de trois (3) mois prévu à
-              l&apos;article&nbsp;8), prestations
-              complémentaires (refonte de site à partir de 449&nbsp;€, fiche
+              supplémentaire pendant la première année, abonnements mensuels
+              (Essentiel 12&nbsp;€&nbsp;/&nbsp;mois sans engagement, Visibilité
+              locale 29&nbsp;€&nbsp;/&nbsp;mois soumis à l&apos;engagement
+              minimal de six (6) mois prévu à l&apos;article&nbsp;8),
+              hébergement seul au-delà de la première année
+              (59&nbsp;€&nbsp;/&nbsp;an), prestations
+              complémentaires (refonte de site à partir de 299&nbsp;€, fiche
               Google Business Profile 99&nbsp;€ lorsqu&apos;elle est souscrite
               seule, plaque NFC d&apos;avis Google 39&nbsp;€, mise en place
               d&apos;une newsletter Brevo 139&nbsp;€) et grille de
-              modifications ponctuelles (10&nbsp;€, 20&nbsp;€ ou 40&nbsp;€
-              selon la nature de la demande, tarifs
-              réduits de moitié pour les Clients abonnés). Les prix sont
+              modifications ponctuelles (15&nbsp;€, 25&nbsp;€ ou 50&nbsp;€
+              selon la nature de la demande, page supplémentaire 99&nbsp;€,
+              tarifs des modifications réduits de 30&nbsp;% pour les Clients
+              abonnés). Le nom de domaine est acquis et payé par le Client, à
+              son nom ; le Prestataire en assure la configuration. Les prix sont
               indiqués en euros et susceptibles de révision ; le tarif
               applicable est celui en vigueur à la date de la commande.
             </p>
@@ -153,20 +156,26 @@ export default function CgvPage() {
           <LegalBlock title="Article 8 – Durée, engagement et résiliation">
             <p>
               L&apos;hébergement fourni avec la création du site est offert
-              pendant la durée de la mise en ligne, sans engagement.
+              pendant les douze (12) premiers mois suivant la mise en ligne.
+              Au-delà, il est inclus dans les abonnements Essentiel et
+              Visibilité locale, ou facturé 59&nbsp;€ par an s&apos;il est
+              souscrit seul. À défaut de l&apos;un ou de l&apos;autre, le
+              Prestataire remet au Client une copie de son site dans les
+              conditions de l&apos;article&nbsp;9.
             </p>
             <p>
-              Les abonnements <strong>Référencement Confort</strong> et{" "}
-              <strong>Référencement &amp; Croissance web</strong> comportent une
-              durée d&apos;engagement minimale de trois (3) mois. Cette durée
-              est la contrepartie de la création et de l&apos;optimisation de la
-              fiche Google Business Profile, prestation unique facturée
-              99&nbsp;€ lorsqu&apos;elle est souscrite seule, comprise sans
-              supplément dans l&apos;abonnement et réalisée dès la souscription.
+              L&apos;abonnement <strong>Essentiel</strong> est sans engagement.
+              L&apos;abonnement <strong>Visibilité locale</strong> comporte une
+              durée d&apos;engagement minimale de six (6) mois. Cette durée est
+              la contrepartie de la création et de l&apos;optimisation de la
+              fiche Google Business Profile (99&nbsp;€ lorsqu&apos;elle est
+              souscrite seule) et de la plaque NFC d&apos;avis Google
+              (39&nbsp;€ seule), comprises sans supplément dans
+              l&apos;abonnement et réalisées dès la souscription.
               La période d&apos;engagement court à compter du premier mois
               complet d&apos;abonnement. En cas de résiliation par le Client
               avant le terme de cette période, les mensualités restant à courir
-              jusqu&apos;au terme des trois (3) mois demeurent exigibles ; le
+              jusqu&apos;au terme des six (6) mois demeurent exigibles ; le
               Client peut, à son choix, s&apos;en acquitter en une seule fois.
             </p>
             <p>

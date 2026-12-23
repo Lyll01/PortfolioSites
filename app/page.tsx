@@ -73,7 +73,7 @@ export default function HomePage() {
               "Référencement Google local (SEO)",
               "Fiche Google Business Profile",
               "Refonte de site web",
-              "Hébergement de site offert",
+              "Hébergement de site offert la première année",
             ],
             priceRange: "€",
             slogan: "Site pro, pas cher, sur-mesure — livré rapidement.",
@@ -86,7 +86,7 @@ export default function HomePage() {
                   name: "Pack Starter — Site one-page sur-mesure",
                   description:
                     "Site internet pro pas cher, livré rapidement, pour auto-entrepreneurs et indépendants.",
-                  price: "389",
+                  price: "349",
                   priceCurrency: "EUR",
                 },
                 {
@@ -101,7 +101,7 @@ export default function HomePage() {
                   "@type": "Offer",
                   name: "Pack Sur-mesure — Projet spécifique",
                   description:
-                    "Site internet entièrement sur-mesure adapté à votre projet, sur devis gratuit. Hébergement et HTTPS offerts.",
+                    "Site internet entièrement sur-mesure adapté à votre projet, sur devis gratuit. Hébergement et HTTPS offerts la première année.",
                   priceCurrency: "EUR",
                 },
                 {
@@ -122,18 +122,18 @@ export default function HomePage() {
                 },
                 {
                   "@type": "Offer",
-                  name: "Référencement Confort — Abonnement mensuel",
+                  name: "Abonnement Essentiel",
                   description:
-                    "Fiche Google Business Profile optimisée, support prioritaire et tarif membre sur les modifications. Hébergement offert.",
-                  price: "15",
+                    "Hébergement, HTTPS, sauvegardes, support prioritaire et −30 % sur les modifications. Sans engagement.",
+                  price: "12",
                   priceCurrency: "EUR",
                 },
                 {
                   "@type": "Offer",
-                  name: "Référencement & Croissance web — Abonnement mensuel",
+                  name: "Abonnement Visibilité locale",
                   description:
-                    "Référencement local, SEO on-page, contenu optimisé et suivi mensuel des performances pour attirer plus de clients sur Google.",
-                  price: "39",
+                    "Tout l'abonnement Essentiel, plus la création de votre fiche Google Business Profile et une plaque NFC d'avis Google offertes. Engagement 6 mois.",
+                  price: "29",
                   priceCurrency: "EUR",
                 },
               ],
@@ -143,7 +143,7 @@ export default function HomePage() {
               priceSpecification: {
                 "@type": "PriceSpecification",
                 priceCurrency: "EUR",
-                minPrice: "389",
+                minPrice: "349",
               },
             },
           }),

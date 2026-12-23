@@ -7,7 +7,7 @@ export const PROJECT_TYPES: SelectItem[] = [
   {
     label: "Création de site",
     options: [
-      { value: "starter", label: "Pack Starter — 389 €" },
+      { value: "starter", label: "Pack Starter — 349 €" },
       { value: "business", label: "Pack Business — 749 €" },
       { value: "sur-mesure", label: "Pack Sur mesure — sur devis" },
     ],
@@ -15,18 +15,18 @@ export const PROJECT_TYPES: SelectItem[] = [
   {
     label: "Site existant",
     options: [
-      { value: "refonte", label: "Refonte de site — à partir de 449 €" },
+      { value: "refonte", label: "Refonte de site — à partir de 299 €" },
       { value: "google-business", label: "Fiche Google Business & Maps — 99 €" },
       { value: "plaque-nfc", label: "Plaque NFC avis Google — 39 €" },
       { value: "newsletter", label: "Newsletter Brevo — 139 €" },
-      { value: "modifications", label: "Modifications ponctuelles (10 / 20 / 40 €)" },
+      { value: "modifications", label: "Modifications ponctuelles (15 / 25 / 50 €, page 99 €)" },
     ],
   },
   {
-    label: "Référencement mensuel",
+    label: "Abonnement mensuel",
     options: [
-      { value: "referencement-confort", label: "Référencement Confort — 15 €/mois (engagement 3 mois)" },
-      { value: "referencement-croissance", label: "Référencement & Croissance web — 39 €/mois (engagement 3 mois)" },
+      { value: "abonnement-essentiel", label: "Essentiel — 12 €/mois (sans engagement)" },
+      { value: "visibilite-locale", label: "Visibilité locale — 29 €/mois (engagement 6 mois)" },
     ],
   },
   { value: "autre", label: "Autre / je ne sais pas encore" },

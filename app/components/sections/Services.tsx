@@ -53,7 +53,7 @@ export function Services() {
               <em className="italic-display">on le fait vivre</em>.
             </>
           }
-          intro="Un site vitrine livré clé en main — hébergement et HTTPS offerts —, puis un abonnement mensuel de référencement pour être trouvé sur Google. Tarifs transparents : la création se paie une fois, sans engagement."
+          intro="Un site vitrine livré clé en main — hébergement offert la première année —, puis un abonnement mensuel pour rester en ligne et être trouvé sur Google. Tarifs transparents : la création se paie une fois, sans engagement."
           theme="dark"
         />
 
@@ -75,7 +75,7 @@ export function Services() {
               </span>
               <span className="text-sm text-cream/85">
                 Hébergement &amp; HTTPS{" "}
-                <span className="text-vermillion">offerts</span>
+                <span className="text-vermillion">offerts 1 an</span>
               </span>
             </li>
             <li className="flex items-center gap-3">
@@ -120,7 +120,7 @@ export function Services() {
                 <p className="mt-5 text-sm text-cream/55">
                   Refonte, fiche Google Business, plaque NFC pour collecter des
                   avis, newsletter clé en main, modifications à l&apos;acte et
-                  abonnements de référencement : tout est détaillé, prix
+                  abonnements mensuels : tout est détaillé, prix
                   compris.
                 </p>
               </div>

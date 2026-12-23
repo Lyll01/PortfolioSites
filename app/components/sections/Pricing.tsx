@@ -17,10 +17,11 @@ import {
 } from "@/app/data/services";
 
 export const HOSTING_INCLUDED = [
-  "Hébergement du site offert",
-  "Certificat SSL (HTTPS) offert",
-  "Nom de domaine mis en ligne",
+  "Hébergement du site offert la 1re année",
+  "Certificat SSL (HTTPS) inclus",
+  "Nom de domaine configuré (à votre charge)",
   "Site publié et visible sur Google",
+  "Ensuite : inclus dans les abonnements, ou 59 €/an",
 ];
 
 export const RGPD_INCLUDED = [
@@ -47,7 +48,7 @@ export function Pricing() {
               step="01"
               kind="Création du site"
               title="Un site fait sur-mesure, livré clé en main."
-              note="Paiement unique · livraison de 1 à 4 semaines"
+              note="Paiement unique · livraison de 7 jours à 3 semaines"
             />
           </Reveal>
 
@@ -64,7 +65,7 @@ export function Pricing() {
           <Reveal>
             <aside
               className="mt-10 flex flex-col gap-5 border border-vermillion/30 bg-vermillion/5 p-6 lg:mt-12 lg:flex-row lg:items-center lg:gap-8 lg:p-7"
-              aria-label="Hébergement offert avec tous les packs de création"
+              aria-label="Hébergement offert la première année avec tous les packs de création"
             >
               <div className="flex items-center gap-4 lg:shrink-0">
                 <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center border border-vermillion text-vermillion">
@@ -75,7 +76,7 @@ export function Pricing() {
                     Offert avec tous les packs
                   </p>
                   <p className="font-display mt-1 text-xl text-cream lg:text-2xl">
-                    Hébergement &amp; HTTPS inclus
+                    Hébergement offert 1 an
                   </p>
                 </div>
               </div>
@@ -155,7 +156,7 @@ export function Pricing() {
                     <p className="mono-label !text-cream/40">
                       MODIFICATIONS PONCTUELLES — TARIFS À L&apos;ACTE
                     </p>
-                    <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
+                    <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
                       {MODIFICATIONS.map((mod) => (
                         <ModificationCard key={mod.label} modification={mod} />
                       ))}
@@ -198,15 +199,15 @@ export function Pricing() {
           <Reveal>
             <PartHeader
               step="02"
-              kind="Référencement mensuel"
-              title="Pour que votre site soit trouvé sur Google et attire des clients."
-              note="Abonnement mensuel · engagement 3 mois minimum · résiliable ensuite à tout moment"
+              kind="Abonnement mensuel"
+              title="Pour que votre site reste en ligne et soit trouvé sur Google."
+              note="Essentiel sans engagement · Visibilité locale engagement 6 mois"
             />
           </Reveal>
 
           <div
             id="offre-referencement"
-            className="mt-12 grid scroll-mt-20 grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3 lg:max-w-6xl"
+            className="mt-12 grid scroll-mt-20 grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:max-w-5xl"
           >
             {RECURRING_PLANS.map((plan, i) => (
               <Reveal key={plan.italic} delay={i * 100}>

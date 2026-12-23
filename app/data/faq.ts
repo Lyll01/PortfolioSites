@@ -12,12 +12,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Combien coûte la création d'un site internet professionnel ?",
     answer:
-      "La création d'un site internet pro et sur-mesure commence à 389 € pour un site one-page, et 749 € pour un site vitrine de 4 à 6 pages. Les projets spécifiques sont sur devis gratuit. Des prix volontairement bas et transparents, sans engagement.",
+      "La création d'un site internet pro et sur-mesure commence à 349 € pour un site one-page, et 749 € pour un site vitrine de 4 à 6 pages. Les projets spécifiques sont sur devis gratuit. Des prix volontairement bas et transparents, sans engagement.",
   },
   {
     question: "En combien de temps mon site est-il livré ?",
     answer:
-      "Un site one-page est livré rapidement (quelques jours), et un site vitrine multi-pages en 1 à 3 semaines selon le projet. La livraison rapide est l'un de nos engagements.",
+      "Un site one-page est livré sous 7 jours, et un site vitrine multi-pages en 1 à 3 semaines selon le projet. La livraison rapide est l'un de nos engagements.",
   },
   {
     question: "Pour qui sont vos sites internet ?",
@@ -32,12 +32,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Aidez-vous à apparaître sur Google ?",
     answer:
-      "Oui. Nous optimisons le référencement Google local (SEO) et créons votre fiche Google Business Profile pour que vos clients vous trouvent sur Google et Google Maps.",
+      "Oui. Chaque site est livré avec un SEO technique de base (balises, sitemap, vitesse). Nous créons aussi votre fiche Google Business Profile pour que vos clients vous trouvent sur Google et Google Maps : 99 € seule, ou offerte avec l'abonnement Visibilité locale.",
   },
   {
     question: "Comment fonctionne la plaque NFC pour les avis Google ?",
     answer:
-      "La plaque contient une puce NFC programmée sur votre fiche Google Business. Votre client pose son téléphone dessus et la page pour laisser un avis s'ouvre directement : rien à installer, aucun QR code à cadrer, aucune adresse à taper. Elle fonctionne sur iPhone et sur Android, se colle sur un comptoir, une table ou une vitrine, et coûte 39 € livrée configurée, sans abonnement.",
+      "La plaque contient une puce NFC programmée sur votre fiche Google Business. Votre client pose son téléphone dessus et la page pour laisser un avis s'ouvre directement : rien à installer, aucun QR code à cadrer, aucune adresse à taper. Elle fonctionne sur iPhone et sur Android, se colle sur un comptoir, une table ou une vitrine, et coûte 39 € livrée configurée, sans abonnement (offerte avec l'abonnement Visibilité locale).",
   },
   {
     question: "Pouvez-vous mettre en place une newsletter ?",
@@ -47,6 +47,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "L'hébergement et le nom de domaine sont-ils inclus ?",
     answer:
-      "L'hébergement du site et le certificat SSL (HTTPS) sont offerts avec tous les packs de création. Votre site est mis en ligne sur votre nom de domaine, publié et visible sur Google.",
+      "L'hébergement du site et le certificat SSL (HTTPS) sont offerts la première année avec tous les packs de création. Ensuite, l'hébergement est inclus dans nos abonnements (dès 12 €/mois), ou facturé 59 €/an seul. Le nom de domaine reste à votre charge et à votre nom (environ 10 à 15 €/an) : nous le configurons pour qu'il pointe vers votre site.",
   },
 ];

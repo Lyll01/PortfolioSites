@@ -21,23 +21,30 @@ export const SERVICES: Service[] = [
       "Pour auto-entrepreneurs et débutants qui veulent exister sur internet — vite, simplement, sans se ruiner.",
     deliverables: [
       "Site one-page sur-mesure",
-      "Sections : présentation, services, zone d'intervention",
+      "Sections : présentation, services, zone d'intervention, contact",
+      "Formulaire de contact",
       "Design responsive (mobile, tablette, desktop)",
+      "SEO technique de base inclus",
+      "HTTPS & pack RGPD inclus",
+      "2 allers-retours de corrections",
     ],
-    price: "389 €",
-    delay: "Livraison rapide",
+    price: "349 €",
+    delay: "Sous 7 jours",
   },
   {
     number: "02",
     title: "Pack",
     italic: "Business",
-    tagline: "VISIBILITÉ LOCALE",
+    tagline: "SITE VITRINE COMPLET",
     description:
       "Pour TPE, artisans, associations et restaurants qui veulent générer des clients locaux avec un vrai site multi-pages.",
     deliverables: [
       "4 à 6 pages (accueil, services, à propos, contact, galerie)",
       "Formulaire de contact complet",
       "Optimisation mobile avancée",
+      "SEO technique de base inclus (balises, sitemap, vitesse)",
+      "HTTPS & pack RGPD inclus",
+      "3 allers-retours de corrections",
     ],
     price: "749 €",
     delay: "1 à 3 semaines",
@@ -54,6 +61,7 @@ export const SERVICES: Service[] = [
       "Évaluation gratuite de votre besoin",
       "Devis détaillé et transparent",
       "Solution pensée pour votre projet",
+      "SEO technique de base inclus",
       "Accompagnement de bout en bout",
     ],
     price: "Sur devis",
@@ -89,7 +97,7 @@ export type ExtraService = {
 export const EXTRA_SERVICES: ExtraService[] = [
   {
     label: "Refonte de site existant",
-    price: "449 €",
+    price: "299 €",
     pricePrefix: "À partir de",
     description:
       "Votre site est daté, lent ou pas responsive ? On le repense entièrement : design moderne, mobile, et plus rapide.",
@@ -99,7 +107,7 @@ export const EXTRA_SERVICES: ExtraService[] = [
     price: "99 €",
     description:
       "Apparaissez sur Google Maps et dans la recherche locale. Création et optimisation complète de votre fiche.",
-    note: "Offerte avec les abonnements de référencement Confort et Croissance web (engagement 3 mois minimum).",
+    note: "Offerte avec l'abonnement Visibilité locale (engagement 6 mois minimum).",
   },
 ];
 
@@ -113,7 +121,7 @@ export type Modification = {
 export const MODIFICATIONS: Modification[] = [
   {
     label: "Modification de texte",
-    price: "10 €",
+    price: "15 €",
     examples: [
       "Correction ou ajout de texte simple",
       "Modification d'informations",
@@ -122,7 +130,7 @@ export const MODIFICATIONS: Modification[] = [
   },
   {
     label: "Modification visuelle",
-    price: "20 €",
+    price: "25 €",
     examples: [
       "Remplacement de photos",
       "Ajustement de sections",
@@ -130,18 +138,27 @@ export const MODIFICATIONS: Modification[] = [
     ],
   },
   {
-    label: "Création ou modification importante",
-    price: "40 €",
+    label: "Modification importante",
+    price: "50 €",
     examples: [
       "Ajout d'une nouvelle section importante",
-      "Création d'une page supplémentaire",
       "Restructuration d'une page existante",
+      "Refonte d'une section",
+    ],
+  },
+  {
+    label: "Page supplémentaire",
+    price: "99 €",
+    examples: [
+      "Création d'une nouvelle page complète",
+      "Design cohérent avec le reste du site",
+      "SEO technique de base inclus",
     ],
   },
 ];
 
 export const MODIFICATIONS_NOTE =
-  "Les demandes complexes ou hors forfait peuvent faire l'objet d'un devis complémentaire.";
+  "Abonnés : −30 % sur les modifications (texte 10,50 €, visuelle 17,50 €, importante 35 €). Les demandes complexes ou hors forfait peuvent faire l'objet d'un devis complémentaire.";
 
 // Abonnements mensuels de référencement (le 2e temps de l'offre)
 export type RecurringPlan = {
@@ -160,41 +177,38 @@ export type RecurringPlan = {
 
 export const RECURRING_PLANS: RecurringPlan[] = [
   {
-    name: "Référencement",
-    italic: "Confort",
-    tagline: "Recommandé — votre présence locale en place sur Google",
-    price: "15 €/mois",
-    commitment: "Engagement 3 mois minimum",
+    name: "Abonnement",
+    italic: "Essentiel",
+    tagline: "Votre site hébergé, sauvegardé et suivi",
+    price: "12 €/mois",
+    commitment: "Sans engagement",
     included: [
-      "Mise en place & optimisation de votre fiche Google Business Profile (Google Maps + recherche)",
+      "Hébergement & HTTPS inclus (au-delà de la 1re année offerte)",
+      "Sauvegardes régulières du site",
       "Support prioritaire (réponse sous 24 à 48h ouvrées)",
-      "Tarif membre sur toutes les modifications (−50 %)",
-      "Modifications réalisées en priorité",
+      "Tarif membre sur toutes les modifications (−30 %)",
       "Bilan de santé du site 2×/an (vitesse, disponibilité, sécurité)",
     ],
-    note: "Engagement minimum de 3 mois : la création et l'optimisation de votre fiche Google Business (99 € seule) est offerte et réalisée dès la souscription. Au-delà des 3 mois, résiliable à tout moment. Tarif membre sur les modifications : texte 5 €, visuelle 10 €, importante 20 €.",
+    note: "Résiliable à tout moment avec un préavis de 15 jours. Tarif membre sur les modifications : texte 10,50 €, visuelle 17,50 €, importante 35 €.",
     objective:
-      "Vous apparaissez sur Google Maps, et chaque évolution de votre site vous revient moins cher.",
-    featured: true,
+      "Votre site reste en ligne et en bonne santé, et chaque évolution vous revient moins cher.",
   },
   {
-    name: "Référencement",
-    italic: "& Croissance web",
-    tagline: "Pour être trouvé sur Google et attirer plus de clients",
-    price: "39 €/mois",
-    commitment: "Engagement 3 mois minimum",
+    name: "Visibilité",
+    italic: "locale",
+    tagline: "Votre présence locale en place sur Google",
+    price: "29 €/mois",
+    commitment: "Engagement 6 mois minimum",
     included: [
-      "Tout le forfait Confort",
-      "Suivi & optimisation continue de votre fiche Google Business Profile",
-      "Référencement local : recherche de mots-clés stratégiques",
-      "Optimisation des pages pour Google (SEO on-page)",
-      "Création ou amélioration de contenu optimisé SEO",
-      "Suivi mensuel des performances (trafic + positionnement)",
-      "2 modifications légères incluses / mois",
+      "Tout l'abonnement Essentiel",
+      "Création & optimisation de votre fiche Google Business Profile (Google Maps + recherche) — offerte",
+      "Plaque NFC Avis Google offerte",
+      "Modifications réalisées en priorité",
     ],
-    note: "Engagement minimum de 3 mois : la création et l'optimisation de votre fiche Google Business (99 € seule) est offerte et réalisée dès la souscription. Au-delà des 3 mois, résiliable à tout moment. Le service de modifications vise à maintenir et améliorer le site, et non à fonctionner comme un service de développement à la demande illimité.",
+    note: "Engagement minimum de 6 mois : la création de votre fiche Google Business (99 € seule) et la plaque NFC (39 € seule) sont offertes et réalisées dès la souscription. Au-delà des 6 mois, résiliable à tout moment.",
     objective:
-      "Améliorer votre position sur Google et attirer plus de clients chaque mois.",
+      "Vous apparaissez sur Google Maps, vous récoltez des avis, et votre site reste suivi.",
+    featured: true,
   },
 ];
 
@@ -240,7 +254,7 @@ export const NFC_REVIEW_PLAQUE: FeaturedProduct = {
     "Testée sur iPhone et Android avant l'envoi",
     "Reprogrammable si votre fiche évolue",
   ],
-  note: "Nécessite une fiche Google Business active. Vous n'en avez pas ? Nous la créons et l'optimisons pour 99 € — offerte avec les abonnements de référencement.",
+  note: "Nécessite une fiche Google Business active. Vous n'en avez pas ? Nous la créons et l'optimisons pour 99 €. Fiche et plaque sont offertes avec l'abonnement Visibilité locale.",
 };
 
 export const NEWSLETTER_BREVO: FeaturedProduct = {

@@ -62,12 +62,12 @@ export const PROCESS_STEPS: ProcessStep[] = [
     title: "Développement & mise en ligne",
     duration: "",
     description:
-      "Je développe et publie votre site. L'hébergement et le HTTPS sont offerts. En option, un abonnement de référencement pour être trouvé sur Google.",
+      "Je développe et publie votre site. L'hébergement et le HTTPS sont offerts la première année. En option, un abonnement pour rester suivi et être trouvé sur Google.",
     deliverables: [
       "Développement et intégration responsive",
-      "Hébergement & HTTPS offerts",
-      "Mise en ligne sur votre nom de domaine",
-      "Référencement mensuel en option",
+      "Hébergement & HTTPS offerts 1 an",
+      "Configuration de votre nom de domaine",
+      "Abonnement mensuel en option",
     ],
   },
 ];
