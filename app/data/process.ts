@@ -50,11 +50,11 @@ export const PROCESS_STEPS: ProcessStep[] = [
     title: "Validation",
     duration: "selon vos retours",
     description:
-      "Vous validez la maquette. Si quelque chose ne vous convient pas, on ajuste. Deux allers-retours sont inclus pour que le résultat soit parfait.",
+      "Vous validez la maquette. Si quelque chose ne vous convient pas, on ajuste. Le nombre d'allers-retours inclus dépend de votre pack : 2 pour le Starter, 3 pour le Business, défini au devis pour le Sur mesure.",
     deliverables: [
       "Présentation détaillée de la maquette",
-      "2 cycles d'aller-retour inclus",
-      "Ajustements jusqu'à votre validation finale",
+      "2 à 3 allers-retours inclus selon le pack",
+      "Validation finale avant développement",
     ],
   },
   {
