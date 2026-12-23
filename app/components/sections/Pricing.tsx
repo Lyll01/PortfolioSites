@@ -7,6 +7,7 @@ import { NfcPlaque } from "./NfcPlaque";
 import { NewsletterOffer } from "./NewsletterOffer";
 import {
   SERVICES,
+  CREATION_TERMS,
   EXTRA_SERVICES,
   MODIFICATIONS,
   MODIFICATIONS_NOTE,
@@ -121,54 +122,22 @@ export function Pricing() {
             </aside>
           </Reveal>
 
-          {/* Extras à la carte */}
-          {(EXTRA_SERVICES.length > 0 || MODIFICATIONS.length > 0) && (
-            <Reveal>
-              <div
-                id="offre-refonte"
-                className="mt-12 scroll-mt-20 border-t border-cream/15 pt-10 lg:mt-16"
-              >
-                <p className="mono-label !text-cream/50">
-                  AUSSI DISPONIBLES — À LA CARTE
-                </p>
-
-                {EXTRA_SERVICES.length > 0 && (
-                  <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
-                    {EXTRA_SERVICES.map((s) => (
-                      <ExtraCard key={s.label} extra={s} />
-                    ))}
-                  </div>
-                )}
-
-                <NfcPlaque />
-
-                <NewsletterOffer />
-
-                {MODIFICATIONS.length > 0 && (
-                  <div
-                    id="offre-modifications"
-                    className={
-                      EXTRA_SERVICES.length > 0
-                        ? "mt-10 scroll-mt-20 lg:mt-12"
-                        : "mt-6 scroll-mt-20"
-                    }
-                  >
-                    <p className="mono-label !text-cream/40">
-                      MODIFICATIONS PONCTUELLES — TARIFS À L&apos;ACTE
-                    </p>
-                    <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
-                      {MODIFICATIONS.map((mod) => (
-                        <ModificationCard key={mod.label} modification={mod} />
-                      ))}
-                    </div>
-                    <p className="mt-6 text-xs italic text-cream/55">
-                      {MODIFICATIONS_NOTE}
-                    </p>
-                  </div>
-                )}
-              </div>
-            </Reveal>
-          )}
+          {/* Modalités de la création : paiement, TVA, contenus */}
+          <Reveal>
+            <dl
+              className="mt-6 grid grid-cols-1 gap-6 border border-cream/15 p-6 md:grid-cols-3 lg:gap-8 lg:p-7"
+              aria-label="Modalités de la création de site"
+            >
+              {CREATION_TERMS.map((term) => (
+                <div key={term.title}>
+                  <dt className="font-display text-xl text-cream">
+                    {term.title}
+                  </dt>
+                  <dd className="mt-2 text-sm text-cream/80">{term.text}</dd>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
         </div>
 
         {/* =========================================================== */}
@@ -215,6 +184,59 @@ export function Pricing() {
               </Reveal>
             ))}
           </div>
+        </div>
+
+        {/* =========================================================== */}
+        {/* PARTIE 03 — À LA CARTE (refonte, fiche, NFC, newsletter…)   */}
+        {/* =========================================================== */}
+        <div id="offre-refonte" className="mt-20 scroll-mt-20 lg:mt-28">
+          <Reveal>
+            <PartHeader
+              step="03"
+              kind="À la carte"
+              title="Des prestations à l'unité, quand vous en avez besoin."
+              note="Paiement unique · sans abonnement"
+            />
+          </Reveal>
+
+          <Reveal>
+            <div>
+              {EXTRA_SERVICES.length > 0 && (
+                <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
+                  {EXTRA_SERVICES.map((s) => (
+                    <ExtraCard key={s.label} extra={s} />
+                  ))}
+                </div>
+              )}
+
+              <NfcPlaque />
+
+              <NewsletterOffer />
+
+              {MODIFICATIONS.length > 0 && (
+                <div
+                  id="offre-modifications"
+                  className={
+                    EXTRA_SERVICES.length > 0
+                      ? "mt-10 scroll-mt-20 lg:mt-12"
+                      : "mt-6 scroll-mt-20"
+                  }
+                >
+                  <p className="mono-label !text-cream/40">
+                    MODIFICATIONS PONCTUELLES — TARIFS À L&apos;ACTE
+                  </p>
+                  <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
+                    {MODIFICATIONS.map((mod) => (
+                      <ModificationCard key={mod.label} modification={mod} />
+                    ))}
+                  </div>
+                  <p className="mt-6 text-xs italic text-cream/55">
+                    {MODIFICATIONS_NOTE}
+                  </p>
+                </div>
+              )}
+            </div>
+          </Reveal>
         </div>
 
         {/* CTA bottom */}

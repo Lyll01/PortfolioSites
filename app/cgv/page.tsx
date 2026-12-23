@@ -23,7 +23,7 @@ export default function CgvPage() {
               Conditions générales de <em className="italic-display">vente</em>
             </>
           }
-          updatedAt="20 août 2026"
+          updatedAt="23 décembre 2026"
         >
           <LegalBlock title="Préambule">
             <p>
@@ -83,12 +83,20 @@ export default function CgvPage() {
               seule, plaque NFC d&apos;avis Google 39&nbsp;€, mise en place
               d&apos;une newsletter Brevo 139&nbsp;€) et grille de
               modifications ponctuelles (15&nbsp;€, 25&nbsp;€ ou 50&nbsp;€
-              selon la nature de la demande, page supplémentaire 99&nbsp;€,
-              tarifs des modifications réduits de 30&nbsp;% pour les Clients
-              abonnés). Le nom de domaine est acquis et payé par le Client, à
+              selon la nature de la demande, page supplémentaire 129&nbsp;€,
+              ces tarifs, page supplémentaire comprise, étant réduits de
+              30&nbsp;% pour les Clients abonnés). Le nom de domaine est acquis et payé par le Client, à
               son nom ; le Prestataire en assure la configuration. Les prix sont
               indiqués en euros et susceptibles de révision ; le tarif
               applicable est celui en vigueur à la date de la commande.
+            </p>
+            <p>
+              L&apos;abonnement Visibilité locale comprend la configuration
+              d&apos;une adresse email professionnelle sur le nom de domaine du
+              Client (service Zimbra Mail d&apos;OVHcloud). La boîte mail est
+              souscrite au nom du Client, qui en règle le coût directement
+              auprès d&apos;OVHcloud ; elle n&apos;est pas comprise dans le prix
+              de l&apos;abonnement.
             </p>
             <p>
               Le Prestataire relève du régime de la micro-entreprise : TVA non
@@ -210,8 +218,9 @@ export default function CgvPage() {
 
           <LegalBlock title="Article 10 – Obligations du Client">
             <p>
-              Le Client s&apos;engage à fournir en temps utile les contenus et
-              accès nécessaires, à garantir qu&apos;il détient les droits sur les
+              Les textes et les photos nécessaires à la création du site sont
+              fournis par le Client. Le Client s&apos;engage à transmettre en
+              temps utile ces contenus et les accès nécessaires, à garantir qu&apos;il détient les droits sur les
               éléments transmis, à régler les sommes dues aux échéances et à
               répondre aux sollicitations dans des délais raisonnables.
             </p>

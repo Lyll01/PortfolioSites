@@ -5,9 +5,9 @@ import { Contact } from "../components/sections/Contact";
 import { ProcessDetailed } from "../components/sections/Process";
 import { STUDIO } from "../data/navigation";
 
-const TITLE = "Contact & devis gratuit — création de site internet à Toulouse";
+const TITLE = "Contact & devis gratuit — création de site internet partout en France";
 const DESCRIPTION =
-  "Décrivez votre projet en quelques lignes : réponse personnelle sous 48h ouvrées, devis détaillé gratuit et sans engagement. Toulouse, Montauban, et partout en France à distance.";
+  "Décrivez votre projet en quelques lignes : réponse personnelle sous 48h ouvrées, devis détaillé gratuit et sans engagement. Partout en France, en visio ou par téléphone.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -58,6 +58,7 @@ export default function ContactPage() {
                 addressRegion: STUDIO.region,
                 addressCountry: "FR",
               },
+              areaServed: { "@type": "Country", name: STUDIO.serviceArea },
             },
           }),
         }}

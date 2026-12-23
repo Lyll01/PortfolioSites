@@ -35,9 +35,9 @@ export function Services() {
       price: NEWSLETTER_BREVO.price,
       highlight: true,
     },
-    ...RECURRING_PLANS.filter((p) => p.featured).map((p) => ({
+    ...RECURRING_PLANS.map((p) => ({
       label: `${p.name} ${p.italic}`,
-      price: `Dès ${p.price}`,
+      price: p.price,
       highlight: false,
     })),
   ];

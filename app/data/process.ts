@@ -14,7 +14,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
     description:
       "On échange sur votre activité, vos objectifs et vos attentes. Je vous propose le pack le plus adapté et un devis transparent — sans engagement.",
     deliverables: [
-      "Visio, appel téléphonique / Présentiel sur Toulouse",
+      "Visio ou appel téléphonique, partout en France",
       "Brief de votre activité et de vos objectifs",
       "Recommandation du pack adapté",
       "Devis clair et sans surprise",

@@ -43,7 +43,7 @@ export function Footer() {
               et associations.
             </p>
             <p className="mt-6 font-mono text-xs uppercase tracking-wider text-cream/50">
-              {STUDIO.city} et alentours · Travaille partout en France
+              Partout en France · Basé à {STUDIO.city}
             </p>
           </div>
 
@@ -121,9 +121,9 @@ export function Footer() {
             className="select-none"
           />
           <p className="mt-6 max-w-md font-mono text-xs uppercase tracking-wider text-cream/40">
-            Le studio web indépendant, basé à {STUDIO.city} et alentours, qui
-            crée des sites internet pas chers et sur-mesure pour les TPE, PME,
-            indépendants et associations, partout en France.
+            Le studio web indépendant qui crée, partout en France, des sites
+            internet pas chers et sur-mesure pour les TPE, PME, indépendants et
+            associations.
           </p>
         </div>
 

@@ -9,7 +9,7 @@ import { STUDIO } from "../data/navigation";
 import { FAQ_ITEMS } from "../data/faq";
 
 const TITLE =
-  "Tarifs création de site internet — à partir de 349 € · Toulouse";
+  "Tarifs création de site internet — à partir de 349 €";
 const DESCRIPTION =
   "Tarifs clairs et sans surprise : site one-page à 349 €, site vitrine 4 à 6 pages à 749 €, refonte dès 299 €, fiche Google Business à 99 €, newsletter Brevo à 139 € et abonnements dès 12 €/mois. Hébergement offert la première année.";
 
@@ -43,8 +43,8 @@ export default function TarifsPage() {
           }
           intro="Deux temps, deux logiques : la création du site se paie une fois, le suivi et la visibilité se pilotent au mois. Tout est listé ci-dessous, options et modifications comprises."
           meta={[
-            "Site one-page dès 349 €",
-            "Site vitrine dès 749 €",
+            "Site one-page à 349 €",
+            "Site vitrine à 749 €",
             "Hébergement offert 1 an",
             "Devis gratuit, sans engagement",
           ]}

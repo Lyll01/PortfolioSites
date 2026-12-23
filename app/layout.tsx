@@ -43,9 +43,9 @@ const instrument = Instrument_Serif({
 const SITE_URL = "https://atelierwebfrance.fr";
 const SITE_NAME = "atelierwebfrance";
 const SITE_TITLE =
-  "Création de site internet pro pas cher sur-mesure à Toulouse et alentours";
+  "Création de site internet pro pas cher, partout en France";
 const SITE_DESCRIPTION =
-  "Site internet professionnel sur-mesure et pas cher pour TPE, PME, indépendants et associations. À partir de 349 €, livraison rapide. Toulouse et alentours. Devis gratuit.";
+  "Site internet professionnel sur-mesure et pas cher pour TPE, PME, indépendants et associations, partout en France. À partir de 349 €, livraison rapide. Devis gratuit.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -57,18 +57,18 @@ export const metadata: Metadata = {
   keywords: [
     "création site internet pas cher",
     "site web professionnel sur-mesure",
-    "site internet pas cher Toulouse",
-    "création site web Montauban",
+    "site internet pas cher France",
+    "création site web à distance",
     "site pro pas cher TPE",
     "site web PME",
     "site internet association",
     "site vitrine indépendant",
-    "freelance création site web Toulouse",
+    "freelance création site web France",
     "livraison rapide site web",
     "référencement Google local",
-    "fiche Google Business Toulouse",
+    "création fiche Google Business",
     "refonte site web pas cher",
-    "création site internet Occitanie",
+    "création site internet partout en France",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -93,7 +93,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: SITE_TITLE,
     description:
-      "Site internet pro pas cher et sur-mesure pour TPE, PME, indépendants et associations. À partir de 349 €, livraison rapide. Toulouse et alentours.",
+      "Site internet pro pas cher et sur-mesure pour TPE, PME, indépendants et associations, partout en France. À partir de 349 €, livraison rapide.",
     images: [
       {
         url: "/favicon-512.png",
@@ -107,7 +107,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_TITLE,
     description:
-      "Site internet pro pas cher et sur-mesure. À partir de 349 €, livraison rapide. Toulouse et alentours.",
+      "Site internet pro pas cher et sur-mesure, partout en France. À partir de 349 €, livraison rapide.",
     images: ["/favicon-512.png"],
   },
   robots: {

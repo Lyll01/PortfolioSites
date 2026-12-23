@@ -72,13 +72,13 @@ export function Contact({ asPageHeader = false }: ContactProps = {}) {
                   </a>
                 </li>
                 <li>
-                  <p className="mono-label">Basé à</p>
+                  <p className="mono-label">Zone d&apos;intervention</p>
                   <p className="mt-2 inline-flex items-center gap-2 text-ink">
                     <MapPin size={16} strokeWidth={1.5} />
-                    {STUDIO.city}, {STUDIO.country}
+                    Toute la France
                   </p>
                   <p className="mt-1 text-xs text-ash">
-                    Déplacement possible à Toulouse et alentours · sinon en visio
+                    En visio ou par téléphone · studio basé à {STUDIO.city}
                   </p>
                 </li>
               </ul>

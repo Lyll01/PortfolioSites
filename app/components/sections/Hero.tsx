@@ -4,7 +4,6 @@ import { Reveal } from "../ui/Reveal";
 import { Eyebrow } from "../ui/Eyebrow";
 import { ValueProps } from "../ui/ValueProps";
 import { Wordmark } from "../ui/Wordmark";
-import { STUDIO } from "@/app/data/navigation";
 
 const AUDIENCES = [
   "PME",
@@ -71,8 +70,8 @@ export function Hero() {
             <Reveal delay={400}>
               <p className="mt-8 max-w-[560px] text-lg leading-relaxed text-ink-soft md:text-xl">
                 Conception, design, développement et référencement Google pour
-                ceux qui veulent un site dont ils sont fiers — à prix accessible
-                et livré rapidement.
+                ceux qui veulent un site dont ils sont fiers — à prix
+                accessible, livré rapidement, partout en France.
               </p>
             </Reveal>
 
@@ -93,20 +92,20 @@ export function Hero() {
             <Reveal delay={560}>
               <dl className="flex flex-col gap-8 border-t border-ink/15 pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
                 <div>
-                  <dt className="mono-label">Basé à</dt>
-                  <dd className="mt-2 text-sm text-ink">
-                    {STUDIO.city}, {STUDIO.country}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="mono-label">Déplacements</dt>
-                  <dd className="mt-2 text-sm text-ink">
-                    Toulouse et alentours
-                  </dd>
-                </div>
-                <div>
-                  <dt className="mono-label">À distance</dt>
+                  <dt className="mono-label">Zone d&apos;intervention</dt>
                   <dd className="mt-2 text-sm text-ink">Toute la France</dd>
+                </div>
+                <div>
+                  <dt className="mono-label">Rendez-vous</dt>
+                  <dd className="mt-2 text-sm text-ink">
+                    En visio ou par téléphone
+                  </dd>
+                </div>
+                <div>
+                  <dt className="mono-label">Devis</dt>
+                  <dd className="mt-2 text-sm text-ink">
+                    Gratuit, sans engagement
+                  </dd>
                 </div>
               </dl>
             </Reveal>

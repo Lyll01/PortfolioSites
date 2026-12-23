@@ -22,7 +22,7 @@ export default function HomePage() {
       </main>
       <Footer />
 
-      {/* JSON-LD — ProfessionalService (Local Business) */}
+      {/* JSON-LD — ProfessionalService (zone servie : toute la France) */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -33,7 +33,7 @@ export default function HomePage() {
             name: "atelierwebfrance",
             alternateName: "Atelier Web France",
             description:
-              "Studio web indépendant à Toulouse — création de sites internet professionnels, pas chers et sur-mesure, livrés rapidement, pour TPE, PME, indépendants et associations. Référencement Google local.",
+              "Studio web indépendant qui intervient dans toute la France — création de sites internet professionnels, pas chers et sur-mesure, livrés rapidement, pour TPE, PME, indépendants et associations. Référencement Google.",
             url: STUDIO.url,
             email: STUDIO.email,
             logo: {
@@ -49,21 +49,8 @@ export default function HomePage() {
               addressRegion: STUDIO.region,
               addressCountry: "FR",
             },
-            // Zones de déplacement pour entretiens + zone servie à distance.
-            areaServed: [
-              { "@type": "City", name: "Toulouse" },
-              { "@type": "City", name: "Montauban" },
-              {
-                "@type": "AdministrativeArea",
-                name: "Tarn-et-Garonne",
-              },
-              {
-                "@type": "AdministrativeArea",
-                name: "Haute-Garonne",
-              },
-              { "@type": "AdministrativeArea", name: "Occitanie" },
-              { "@type": "Country", name: "France" },
-            ],
+            // L'adresse situe le studio ; la zone servie est nationale.
+            areaServed: { "@type": "Country", name: STUDIO.serviceArea },
             knowsAbout: [
               "Création de site internet",
               "Plaque NFC avis Google",
@@ -124,7 +111,7 @@ export default function HomePage() {
                   "@type": "Offer",
                   name: "Abonnement Essentiel",
                   description:
-                    "Hébergement, HTTPS, sauvegardes, support prioritaire et −30 % sur les modifications. Sans engagement.",
+                    "Hébergement, HTTPS, sauvegardes, support prioritaire et −30 % sur toutes les modifications, page supplémentaire comprise. Sans engagement.",
                   price: "12",
                   priceCurrency: "EUR",
                 },
@@ -132,7 +119,7 @@ export default function HomePage() {
                   "@type": "Offer",
                   name: "Abonnement Visibilité locale",
                   description:
-                    "Tout l'abonnement Essentiel, plus la création de votre fiche Google Business Profile et une plaque NFC d'avis Google offertes. Engagement 6 mois.",
+                    "Tout l'abonnement Essentiel, plus la création de votre fiche Google Business Profile et une plaque NFC d'avis Google offertes, et la configuration de votre adresse email professionnelle. Engagement 6 mois.",
                   price: "29",
                   priceCurrency: "EUR",
                 },

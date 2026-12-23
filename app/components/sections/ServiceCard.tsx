@@ -29,7 +29,7 @@ export function ServiceCard({
   const divider = custom ? "border-cream/15" : "border-ink/10";
   const ctaHover = custom ? "hover:text-cream" : "hover:text-vermillion-deep";
 
-  const priceLabel = custom ? "Tarification" : "À partir de";
+  const priceLabel = custom ? "Tarification" : "Prix fixe";
   const ctaText = custom ? "Évaluer mon besoin" : "Choisir";
   const ctaAria = custom
     ? "Évaluer mon besoin pour un projet sur mesure"

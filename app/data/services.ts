@@ -23,6 +23,7 @@ export const SERVICES: Service[] = [
       "Site one-page sur-mesure",
       "Sections : présentation, services, zone d'intervention, contact",
       "Formulaire de contact",
+      "Textes et photos fournis par vos soins",
       "Design responsive (mobile, tablette, desktop)",
       "SEO technique de base inclus",
       "HTTPS & pack RGPD inclus",
@@ -41,6 +42,7 @@ export const SERVICES: Service[] = [
     deliverables: [
       "4 à 6 pages (accueil, services, à propos, contact, galerie)",
       "Formulaire de contact complet",
+      "Textes et photos fournis par vos soins",
       "Optimisation mobile avancée",
       "SEO technique de base inclus (balises, sitemap, vitesse)",
       "HTTPS & pack RGPD inclus",
@@ -61,6 +63,7 @@ export const SERVICES: Service[] = [
       "Évaluation gratuite de votre besoin",
       "Devis détaillé et transparent",
       "Solution pensée pour votre projet",
+      "Textes et photos fournis par vos soins",
       "SEO technique de base inclus",
       "Accompagnement de bout en bout",
     ],
@@ -85,7 +88,24 @@ export const SERVICES: Service[] = [
   // },
 ];
 
-// Services additionnels (affichés sous les 3 packs principaux)
+// Modalités communes à toutes les créations de site (affichées sur /tarifs,
+// alignées sur les articles 3, 4 et 10 des CGV).
+export const CREATION_TERMS: { title: string; text: string }[] = [
+  {
+    title: "Paiement en 2 fois",
+    text: "Acompte de 40 % à la commande, solde de 60 % à la livraison du site.",
+  },
+  {
+    title: "TVA non applicable",
+    text: "Article 293 B du CGI : le prix affiché est le prix que vous payez.",
+  },
+  {
+    title: "Textes et photos",
+    text: "Fournis par vos soins. La création démarre à réception de vos contenus et de l'acompte.",
+  },
+];
+
+// Services additionnels (affichés à la carte, après les abonnements)
 export type ExtraService = {
   label: string;
   price: string;
@@ -148,7 +168,7 @@ export const MODIFICATIONS: Modification[] = [
   },
   {
     label: "Page supplémentaire",
-    price: "99 €",
+    price: "129 €",
     examples: [
       "Création d'une nouvelle page complète",
       "Design cohérent avec le reste du site",
@@ -158,7 +178,7 @@ export const MODIFICATIONS: Modification[] = [
 ];
 
 export const MODIFICATIONS_NOTE =
-  "Abonnés : −30 % sur les modifications (texte 10,50 €, visuelle 17,50 €, importante 35 €). Les demandes complexes ou hors forfait peuvent faire l'objet d'un devis complémentaire.";
+  "Abonnés : −30 % sur toutes les modifications, page supplémentaire comprise (texte 10,50 €, visuelle 17,50 €, importante 35 €, page 90,30 €). Les demandes complexes ou hors forfait peuvent faire l'objet d'un devis complémentaire.";
 
 // Abonnements mensuels Essentiel et Visibilité locale (le 2e temps de l'offre)
 export type RecurringPlan = {
@@ -186,10 +206,10 @@ export const RECURRING_PLANS: RecurringPlan[] = [
       "Hébergement & HTTPS inclus (au-delà de la 1re année offerte)",
       "Sauvegardes régulières du site",
       "Support prioritaire (réponse sous 24 à 48h ouvrées)",
-      "Tarif membre sur toutes les modifications (−30 %)",
+      "Tarif membre sur toutes les modifications, page supplémentaire comprise (−30 %)",
       "Bilan de santé du site 2×/an (vitesse, disponibilité, sécurité)",
     ],
-    note: "Résiliable à tout moment avec un préavis de 15 jours. Tarif membre sur les modifications : texte 10,50 €, visuelle 17,50 €, importante 35 €.",
+    note: "Résiliable à tout moment avec un préavis de 15 jours. Tarif membre : texte 10,50 €, visuelle 17,50 €, importante 35 €, page supplémentaire 90,30 €.",
     objective:
       "Votre site reste en ligne et en bonne santé, et chaque évolution vous revient moins cher.",
   },
@@ -203,9 +223,10 @@ export const RECURRING_PLANS: RecurringPlan[] = [
       "Tout l'abonnement Essentiel",
       "Création & optimisation de votre fiche Google Business Profile (Google Maps + recherche) — offerte",
       "Plaque NFC Avis Google offerte",
+      "Configuration de votre adresse email professionnelle (contact@votre-domaine.fr) sur Zimbra Mail d'OVHcloud",
       "Modifications réalisées en priorité",
     ],
-    note: "Engagement minimum de 6 mois : la création de votre fiche Google Business (99 € seule) et la plaque NFC (39 € seule) sont offertes et réalisées dès la souscription. Au-delà des 6 mois, résiliable à tout moment.",
+    note: "Engagement minimum de 6 mois : la création de votre fiche Google Business (99 € seule) et la plaque NFC (39 € seule) sont offertes et réalisées dès la souscription. La boîte mail reste à votre nom et vous est facturée directement par OVHcloud, avec votre nom de domaine. Au-delà des 6 mois, résiliable à tout moment.",
     objective:
       "Vous apparaissez sur Google Maps, vous récoltez des avis, et votre site reste suivi.",
     featured: true,

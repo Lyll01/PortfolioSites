@@ -19,7 +19,7 @@ export const PROJECT_TYPES: SelectItem[] = [
       { value: "google-business", label: "Fiche Google Business & Maps — 99 €" },
       { value: "plaque-nfc", label: "Plaque NFC avis Google — 39 €" },
       { value: "newsletter", label: "Newsletter Brevo — 139 €" },
-      { value: "modifications", label: "Modifications ponctuelles (15 / 25 / 50 €, page 99 €)" },
+      { value: "modifications", label: "Modifications ponctuelles (15 / 25 / 50 €, page 129 €)" },
     ],
   },
   {
@@ -37,5 +37,6 @@ export const BUDGETS: SelectItem[] = [
   { value: "lt500", label: "Moins de 500 €" },
   { value: "500-1000", label: "500 € – 1 000 €" },
   { value: "1000-2500", label: "1 000 € – 2 500 €" },
+  { value: "gt2500", label: "Plus de 2 500 €" },
   { value: "mensuel", label: "Abonnement mensuel uniquement" },
 ];

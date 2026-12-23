@@ -12,7 +12,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Combien coûte la création d'un site internet professionnel ?",
     answer:
-      "La création d'un site internet pro et sur-mesure commence à 349 € pour un site one-page, et 749 € pour un site vitrine de 4 à 6 pages. Les projets spécifiques sont sur devis gratuit. Des prix volontairement bas et transparents, sans engagement.",
+      "La création d'un site internet pro et sur-mesure coûte 349 € pour un site one-page et 749 € pour un site vitrine de 4 à 6 pages, textes et photos fournis par vos soins. Le paiement se fait en deux fois : 40 % à la commande, 60 % à la livraison. TVA non applicable (article 293 B du CGI). Les projets spécifiques sont sur devis gratuit. Des prix volontairement bas et transparents, sans engagement.",
   },
   {
     question: "En combien de temps mon site est-il livré ?",
@@ -25,9 +25,9 @@ export const FAQ_ITEMS: FaqItem[] = [
       "Nous créons des sites internet sur-mesure pour les TPE, PME, indépendants, auto-entrepreneurs, artisans et associations qui veulent une présence en ligne professionnelle à prix accessible.",
   },
   {
-    question: "Intervenez-vous à Toulouse, Montauban et alentours ?",
+    question: "Intervenez-vous partout en France ?",
     answer:
-      "Oui. Basés à Toulouse, nous nous déplaçons pour les entretiens à Toulouse, Montauban, et alentours. Nous travaillons aussi à distance partout en France.",
+      "Oui, nous créons des sites internet dans toute la France. Le projet se déroule entièrement à distance, du premier rendez-vous en visio ou par téléphone jusqu'à la mise en ligne, et les tarifs sont les mêmes quelle que soit votre ville. Le studio étant basé à Toulouse, un rendez-vous en personne est aussi possible dans le secteur.",
   },
   {
     question: "Aidez-vous à apparaître sur Google ?",

@@ -8,7 +8,7 @@ import { Contact } from "../components/sections/Contact";
 import { STUDIO } from "../data/navigation";
 import { CASES } from "../data/cases";
 
-const TITLE = "Réalisations — sites internet créés à Toulouse et alentours";
+const TITLE = "Réalisations — exemples de sites internet créés sur-mesure";
 const DESCRIPTION =
   "Exemples concrets de sites internet créés pour des associations, artisans et indépendants : contexte du projet, services mobilisés et résultats chiffrés avant/après.";
 

@@ -53,7 +53,6 @@ export const STUDIO = {
   city: "Toulouse",
   region: "Occitanie",
   country: "France",
-  // Zones d'intervention pour le SEO local (déplacements possibles pour entretiens).
-  serviceAreas: ["Toulouse", "Montauban", "Occitanie"],
-  serviceAreaLabel: "Toulouse, Montauban, et alentours",
+  // Zone servie : nationale. La ville ci-dessus n'est que l'adresse du studio.
+  serviceArea: "France",
 };
