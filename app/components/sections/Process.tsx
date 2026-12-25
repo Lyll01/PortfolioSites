@@ -16,7 +16,7 @@ export function Process() {
       <Container>
         <SectionHeader
           title="Comment se déroule votre projet"
-          intro="Du premier échange à la mise en ligne, comptez en moyenne 2 à 4 semaines. Vous savez à chaque étape où on en est."
+          intro="Comptez 7 jours pour un site one-page et 1 à 3 semaines pour un site vitrine. Vous savez à chaque étape où on en est."
         />
 
         <ol className="mt-16 grid [counter-reset:step] grid-cols-1 gap-6 md:grid-cols-2 lg:mt-20 lg:grid-cols-3">
@@ -65,7 +65,7 @@ export function ProcessDetailed() {
       <Container>
         <SectionHeader
           title="Ce qui se passe après votre message"
-          intro="Du premier échange à la mise en ligne, comptez en moyenne 2 à 4 semaines. Vous savez à chaque étape où on en est, et ce que vous recevez."
+          intro="Comptez 7 jours pour un site one-page et 1 à 3 semaines pour un site vitrine. Vous savez à chaque étape où on en est, et ce que vous recevez."
         />
 
         <ol className="mt-16 [counter-reset:step] lg:mt-24">
