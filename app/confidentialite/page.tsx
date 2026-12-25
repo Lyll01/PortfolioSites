@@ -5,7 +5,7 @@ import { LegalPage, LegalBlock } from "../components/layout/LegalPage";
 import { STUDIO } from "../data/navigation";
 
 export const metadata: Metadata = {
-  title: "Politique de confidentialité — atelierwebfrance",
+  title: "Politique de confidentialité",
   description:
     "Comment atelierwebfrance collecte, utilise et protège vos données personnelles, conformément au RGPD.",
   robots: { index: false, follow: true },
@@ -17,12 +17,7 @@ export default function ConfidentialitePage() {
       <Header />
       <main>
         <LegalPage
-          eyebrow="RGPD · DONNÉES PERSONNELLES"
-          title={
-            <>
-              Politique de <em className="italic-display">confidentialité</em>
-            </>
-          }
+          title="Politique de confidentialité"
           updatedAt="20 août 2026"
         >
           <LegalBlock title="Préambule">
@@ -64,10 +59,10 @@ export default function ConfidentialitePage() {
           </LegalBlock>
 
           <LegalBlock title="Données collectées et finalités">
-            <p>Nous collectons uniquement les données nécessaires :</p>
+            <p>Seules les données nécessaires sont collectées :</p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
-                <strong>Formulaire de contact</strong> — nom, adresse email,
+                <strong>Formulaire de contact</strong> : nom, adresse email,
                 entreprise (facultatif), type de projet, budget (facultatif) et
                 contenu de votre message. Finalité : répondre à votre demande et
                 établir un éventuel devis. Base légale : l&apos;exécution de
@@ -75,14 +70,14 @@ export default function ConfidentialitePage() {
                 du RGPD). Conservation : 3 ans après le dernier contact.
               </li>
               <li>
-                <strong>Données techniques</strong> — adresse IP, type de
+                <strong>Données techniques</strong> : adresse IP, type de
                 navigateur et journaux de connexion, collectés automatiquement
-                par notre hébergeur à des fins de sécurité et de bon
+                par l&apos;hébergeur à des fins de sécurité et de bon
                 fonctionnement du site. Base légale : intérêt légitime (article
                 6.1.f). Conservation : 30 jours par l&apos;hébergeur.
               </li>
               <li>
-                <strong>Mesure d&apos;audience</strong> — statistiques de
+                <strong>Mesure d&apos;audience</strong> : statistiques de
                 fréquentation (pages vues, provenance, type d&apos;appareil)
                 collectées via Google Analytics afin d&apos;améliorer le site.
                 Base légale : votre consentement (article 82 de la loi
@@ -104,17 +99,17 @@ export default function ConfidentialitePage() {
             </p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
-                <strong>Web3Forms</strong> — acheminement du formulaire de
+                <strong>Web3Forms</strong> : acheminement du formulaire de
                 contact. Les messages transitent par ce service jusqu&apos;à
-                notre boîte email.
+                ma boîte email.
               </li>
               <li>
-                <strong>GitHub, Inc.</strong> (États-Unis) — hébergement du
+                <strong>GitHub, Inc.</strong> (États-Unis) : hébergement du
                 site sur GitHub Pages.
               </li>
               <li>
                 <strong>Google Ireland Ltd / Google LLC</strong> (Irlande et
-                États-Unis) — Google Analytics 4, pour la mesure
+                États-Unis) : Google Analytics 4, pour la mesure
                 d&apos;audience, uniquement après votre consentement.
               </li>
             </ul>
@@ -152,13 +147,13 @@ export default function ConfidentialitePage() {
             </p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
-                <strong>awf_cookie_consent</strong> (atelierwebfrance) —
+                <strong>awf_cookie_consent</strong> (atelierwebfrance) :
                 mémorise votre choix de consentement. Strictement nécessaire,
                 exempté de consentement. Durée : 6 mois.
               </li>
               <li>
-                <strong>_ga</strong> et <strong>_ga_&lt;ID&gt;</strong> (Google)
-                — distinguent les visiteurs et maintiennent la session de
+                <strong>_ga</strong> et <strong>_ga_&lt;ID&gt;</strong> (Google) :
+                distinguent les visiteurs et maintiennent la session de
                 mesure. Durée : 13 mois.
               </li>
             </ul>
@@ -189,8 +184,8 @@ export default function ConfidentialitePage() {
               disposez d&apos;un droit d&apos;accès, de rectification,
               d&apos;effacement, de limitation, d&apos;opposition et de
               portabilité de vos données, du droit de retirer votre consentement
-              à tout moment — sans que cela remette en cause les traitements
-              déjà effectués — ainsi que du droit de définir des directives
+              à tout moment (sans que cela remette en cause les traitements
+              déjà effectués), ainsi que du droit de définir des directives
               relatives au sort de vos données après votre décès. Vous pouvez
               exercer ces droits en écrivant à{" "}
               <a
@@ -208,7 +203,7 @@ export default function ConfidentialitePage() {
             </p>
             <p>
               Vous avez également le droit d&apos;introduire une réclamation
-              auprès de la CNIL — 3 place de Fontenoy, TSA 80715, 75334 Paris
+              auprès de la CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris
               Cedex 07 (
               <a
                 href="https://www.cnil.fr"
@@ -224,7 +219,7 @@ export default function ConfidentialitePage() {
 
           <LegalBlock title="Sécurité">
             <p>
-              Nous mettons en œuvre des mesures techniques et organisationnelles
+              Je mets en œuvre des mesures techniques et organisationnelles
               appropriées (connexion sécurisée HTTPS, accès restreint aux
               données) pour protéger vos données contre tout accès, perte ou
               divulgation non autorisés.

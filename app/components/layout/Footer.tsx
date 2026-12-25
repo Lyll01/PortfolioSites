@@ -38,18 +38,16 @@ export function Footer() {
               <Wordmark size="lg" variant="light" />
             </a>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-cream/70">
-              Studio web indépendant — création de sites internet pro, pas chers
-              et sur-mesure, et référencement Google pour TPE, PME, indépendants
-              et associations.
-            </p>
-            <p className="mt-6 font-mono text-xs uppercase tracking-wider text-cream/50">
-              Partout en France · Basé à {STUDIO.city}
+              Studio web indépendant basé à {STUDIO.city}. Je crée des sites
+              internet pro, pas chers et sur-mesure pour les TPE, PME,
+              indépendants et associations, partout en France, et je
+              m&apos;occupe de leur référencement Google.
             </p>
           </div>
 
           {/* Navigation */}
           <div className="lg:col-span-2">
-            <h3 className="mono-label !text-cream/60">Navigation</h3>
+            <h3 className="small-label !text-cream/60">Navigation</h3>
             <ul className="mt-6 space-y-3">
               {NAV_LINKS.map((link) => (
                 <li key={link.id}>
@@ -75,7 +73,7 @@ export function Footer() {
 
           {/* Offers */}
           <div className="lg:col-span-2">
-            <h3 className="mono-label !text-cream/60">Offres</h3>
+            <h3 className="small-label !text-cream/60">Offres</h3>
             <ul className="mt-6 space-y-3">
               {OFFERS.map((o) => (
                 <li key={o.label}>
@@ -92,7 +90,7 @@ export function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-4">
-            <h3 className="mono-label !text-cream/60">Contact</h3>
+            <h3 className="small-label !text-cream/60">Contact</h3>
             <ul className="mt-6 space-y-3 text-sm">
               <li>
                 <a
@@ -120,16 +118,11 @@ export function Footer() {
             as="p"
             className="select-none"
           />
-          <p className="mt-6 max-w-md font-mono text-xs uppercase tracking-wider text-cream/40">
-            Le studio web indépendant qui crée, partout en France, des sites
-            internet pas chers et sur-mesure pour les TPE, PME, indépendants et
-            associations.
-          </p>
         </div>
 
         <div className="flex flex-col gap-4 border-t border-cream/15 py-8 text-xs text-cream/60 md:flex-row md:items-center md:justify-between">
           <p>
-            © {year} AtelierWebFrance · Tous droits réservés.
+            © {year} AtelierWebFrance. Tous droits réservés.
           </p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             {LEGAL.map((l) => (

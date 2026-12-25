@@ -22,7 +22,7 @@ export const HOSTING_INCLUDED = [
   "Certificat SSL (HTTPS) inclus",
   "Nom de domaine configuré (à votre charge)",
   "Site publié et visible sur Google",
-  "Ensuite : inclus dans les abonnements, ou 59 €/an",
+  "Ensuite inclus dans les abonnements, ou 59 €/an",
 ];
 
 export const RGPD_INCLUDED = [
@@ -46,17 +46,15 @@ export function Pricing() {
         <div id="offre-creation" className="scroll-mt-20">
           <Reveal>
             <PartHeader
-              step="01"
-              kind="Création du site"
-              title="Un site fait sur-mesure, livré clé en main."
-              note="Paiement unique · livraison de 7 jours à 3 semaines"
+              title="Création du site"
+              note="Paiement unique, livraison de 7 jours à 3 semaines"
             />
           </Reveal>
 
           {/* 3 packs de création */}
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {SERVICES.map((service, i) => (
-              <Reveal key={service.number} delay={i * 100} as="article">
+              <Reveal key={service.title} delay={i * 100} as="article">
                 <ServiceCard service={service} ctaHref="/contact" />
               </Reveal>
             ))}
@@ -73,20 +71,17 @@ export function Pricing() {
                   <ServerCog size={22} strokeWidth={1.5} />
                 </span>
                 <div>
-                  <p className="mono-label !text-vermillion">
-                    Offert 1 an avec tous les packs
+                  <p className="small-label !text-vermillion">
+                    Avec tous les packs
                   </p>
                   <p className="font-display mt-1 text-xl text-cream lg:text-2xl">
                     Hébergement offert 1 an
                   </p>
                 </div>
               </div>
-              <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-cream/80 lg:ml-auto lg:justify-end">
+              <ul className="grid list-disc gap-x-10 gap-y-2 pl-4 text-sm text-cream/80 marker:text-cream/40 sm:grid-cols-2 lg:ml-auto">
                 {HOSTING_INCLUDED.map((item) => (
-                  <li key={item} className="flex items-center gap-2">
-                    <span aria-hidden className="text-vermillion">·</span>
-                    {item}
-                  </li>
+                  <li key={item}>{item}</li>
                 ))}
               </ul>
             </aside>
@@ -103,7 +98,7 @@ export function Pricing() {
                   <ShieldCheck size={22} strokeWidth={1.5} />
                 </span>
                 <div>
-                  <p className="mono-label !text-cream/50">
+                  <p className="small-label !text-cream/50">
                     Inclus dans tous les packs
                   </p>
                   <p className="font-display mt-1 text-xl text-cream lg:text-2xl">
@@ -111,12 +106,9 @@ export function Pricing() {
                   </p>
                 </div>
               </div>
-              <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-cream/80 lg:ml-auto lg:justify-end">
+              <ul className="grid list-disc gap-x-10 gap-y-2 pl-4 text-sm text-cream/80 marker:text-cream/40 sm:grid-cols-2 lg:ml-auto">
                 {RGPD_INCLUDED.map((item) => (
-                  <li key={item} className="flex items-center gap-2">
-                    <span aria-hidden className="text-cream/40">·</span>
-                    {item}
-                  </li>
+                  <li key={item}>{item}</li>
                 ))}
               </ul>
             </aside>
@@ -151,12 +143,12 @@ export function Pricing() {
             >
               <ArrowDown size={18} strokeWidth={1.5} />
             </span>
-            <p className="mono-label mt-4 !text-vermillion">
-              FORTEMENT RECOMMANDÉ AVEC LA CRÉATION
+            <p className="small-label mt-4 !text-vermillion">
+              Recommandé avec la création
             </p>
             <p className="font-display mt-3 max-w-xl text-2xl text-cream lg:text-3xl">
-              Votre site est en ligne, hébergé et sécurisé.{" "}
-              <em className="italic-display">Reste à ce qu&apos;on le trouve sur Google.</em>
+              Une fois le site en ligne, il faut encore qu&apos;on le trouve sur
+              Google.
             </p>
           </div>
         </Reveal>
@@ -167,10 +159,8 @@ export function Pricing() {
         <div id="offre-maintenance" className="mt-16 scroll-mt-20 lg:mt-20">
           <Reveal>
             <PartHeader
-              step="02"
-              kind="Abonnement mensuel"
-              title="Pour que votre site reste en ligne et soit trouvé sur Google."
-              note="Essentiel sans engagement · Visibilité locale engagement 6 mois"
+              title="Abonnements mensuels"
+              note="Essentiel sans engagement, Visibilité locale avec engagement de 6 mois"
             />
           </Reveal>
 
@@ -179,7 +169,7 @@ export function Pricing() {
             className="mt-12 grid scroll-mt-20 grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:max-w-5xl"
           >
             {RECURRING_PLANS.map((plan, i) => (
-              <Reveal key={plan.italic} delay={i * 100}>
+              <Reveal key={plan.name} delay={i * 100}>
                 <RecurringCard plan={plan} />
               </Reveal>
             ))}
@@ -192,10 +182,8 @@ export function Pricing() {
         <div id="offre-refonte" className="mt-20 scroll-mt-20 lg:mt-28">
           <Reveal>
             <PartHeader
-              step="03"
-              kind="À la carte"
-              title="Des prestations à l'unité, quand vous en avez besoin."
-              note="Paiement unique · sans abonnement"
+              title="Prestations à la carte"
+              note="Paiement unique, sans abonnement"
             />
           </Reveal>
 
@@ -222,8 +210,8 @@ export function Pricing() {
                       : "mt-6 scroll-mt-20"
                   }
                 >
-                  <p className="mono-label !text-cream/40">
-                    MODIFICATIONS PONCTUELLES — TARIFS À L&apos;ACTE
+                  <p className="small-label !text-cream/40">
+                    Modifications ponctuelles, tarifs à l&apos;acte
                   </p>
                   <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
                     {MODIFICATIONS.map((mod) => (
@@ -242,7 +230,7 @@ export function Pricing() {
         {/* CTA bottom */}
         <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-cream/15 pt-8 sm:flex-row sm:items-center lg:mt-28">
           <p className="text-cream/70">
-            Pas sûr de votre besoin ? Un devis gratuit, sans engagement.
+            Pas sûr de votre besoin ? Demandez un devis, c&apos;est gratuit et sans engagement.
           </p>
           <Link
             href="/contact"
@@ -260,27 +248,20 @@ export function Pricing() {
 }
 
 function PartHeader({
-  step,
-  kind,
   title,
   note,
 }: {
-  step: string;
-  kind: string;
   title: string;
   note: string;
 }) {
   return (
     <div className="flex flex-col gap-4 border-t border-cream/15 pt-8 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
       <div className="max-w-2xl">
-        <p className="mono-label !text-vermillion">
-          PARTIE {step} · {kind.toUpperCase()}
-        </p>
-        <h2 className="display mt-3 text-3xl text-cream lg:text-4xl">
+        <h2 className="display text-3xl text-cream lg:text-4xl">
           {title}
         </h2>
       </div>
-      <p className="mono-label !text-cream/50 lg:text-right">{note}</p>
+      <p className="small-label !text-cream/50 lg:text-right">{note}</p>
     </div>
   );
 }
@@ -294,7 +275,7 @@ function ExtraCard({ extra }: { extra: ExtraService }) {
         </h3>
         <div className="shrink-0 text-right">
           {extra.pricePrefix && (
-            <p className="mono-label !text-cream/45">{extra.pricePrefix}</p>
+            <p className="small-label !text-cream/45">{extra.pricePrefix}</p>
           )}
           <p className="font-display text-3xl text-vermillion lg:text-4xl">
             {extra.price}
@@ -324,14 +305,9 @@ function ModificationCard({ modification }: { modification: Modification }) {
           {modification.price}
         </span>
       </div>
-      <ul className="mt-4 space-y-2 text-sm text-cream/75">
+      <ul className="mt-4 list-disc space-y-2 pl-4 text-sm text-cream/75 marker:text-vermillion">
         {modification.examples.map((ex) => (
-          <li key={ex} className="flex gap-2">
-            <span aria-hidden className="text-vermillion">
-              ·
-            </span>
-            <span>{ex}</span>
-          </li>
+          <li key={ex}>{ex}</li>
         ))}
       </ul>
     </article>
@@ -349,23 +325,22 @@ function RecurringCard({ plan }: { plan: RecurringPlan }) {
       }`}
     >
       {featured && (
-        <span className="absolute -top-3 left-7 inline-flex items-center bg-vermillion px-3 py-1 font-mono text-xs uppercase tracking-wider text-cream">
+        <span className="absolute -top-3 left-7 inline-flex items-center bg-vermillion px-3 py-1 text-xs font-medium text-cream">
           Recommandé
         </span>
       )}
 
       <header>
         <h3 className="font-display text-2xl text-cream lg:text-3xl">
-          {plan.name}{" "}
-          <em className="italic-display text-vermillion">{plan.italic}</em>
+          {plan.name}
         </h3>
-        <p className="mt-1 mono-label !text-cream/50">{plan.tagline}</p>
+        <p className="mt-1 small-label !text-cream/50">{plan.tagline}</p>
         <p className="mt-5 font-display text-4xl text-cream lg:text-5xl">
           {plan.price}
         </p>
         {plan.commitment && (
           <p
-            className={`mono-label mt-2 ${
+            className={`small-label mt-2 ${
               featured ? "!text-vermillion" : "!text-cream/50"
             }`}
           >
@@ -411,7 +386,7 @@ function RecurringCard({ plan }: { plan: RecurringPlan }) {
       )}
 
       <footer className="mt-auto border-t border-cream/10 pt-5">
-        <p className="mono-label !text-cream/50">Objectif</p>
+        <p className="small-label !text-cream/50">Objectif</p>
         <p className="mt-2 text-sm italic text-cream/70">{plan.objective}</p>
       </footer>
     </article>

@@ -1,11 +1,9 @@
 import { ReactNode } from "react";
 import Link from "next/link";
 import { Container } from "../ui/Container";
-import { Eyebrow } from "../ui/Eyebrow";
 import { Reveal } from "../ui/Reveal";
 
 type Props = {
-  eyebrow: string;
   title: ReactNode;
   intro?: ReactNode;
   /** Éléments de réassurance affichés sous l'intro (prix, délai, garanties…). */
@@ -19,7 +17,6 @@ type Props = {
  * Porte le <h1> de la page — SectionHeader, lui, rend un <h2>.
  */
 export function PageHero({
-  eyebrow,
   title,
   intro,
   meta,
@@ -38,7 +35,7 @@ export function PageHero({
       <Container>
         <Link
           href="/"
-          className={`mono-label inline-flex items-center gap-2 transition-colors hover:text-vermillion ${
+          className={`small-label inline-flex items-center gap-2 transition-colors hover:text-vermillion ${
             dark ? "!text-cream/50" : "text-ash"
           }`}
         >
@@ -47,11 +44,8 @@ export function PageHero({
 
         <div className="mt-10 max-w-3xl">
           <Reveal>
-            <Eyebrow className={dark ? "!text-cream/60" : ""}>{eyebrow}</Eyebrow>
-          </Reveal>
-          <Reveal delay={80}>
             <h1
-              className={`display mt-4 text-4xl sm:text-5xl lg:text-6xl ${
+              className={`display text-4xl sm:text-5xl lg:text-6xl ${
                 dark ? "text-cream" : "text-ink"
               }`}
             >
@@ -59,7 +53,7 @@ export function PageHero({
             </h1>
           </Reveal>
           {intro && (
-            <Reveal delay={160}>
+            <Reveal delay={80}>
               <p
                 className={`mt-6 text-lg leading-relaxed ${
                   dark ? "text-cream/70" : "text-ink-soft"
@@ -72,21 +66,16 @@ export function PageHero({
         </div>
 
         {meta && meta.length > 0 && (
-          <Reveal delay={240}>
+          <Reveal delay={160}>
             <ul
-              className={`mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t pt-6 text-sm ${
+              className={`mt-10 flex flex-wrap gap-x-10 gap-y-3 border-t pt-6 text-sm ${
                 dark
                   ? "border-cream/15 text-cream/70"
                   : "border-ink/15 text-ink-soft"
               }`}
             >
               {meta.map((m) => (
-                <li key={m} className="flex items-center gap-2">
-                  <span aria-hidden className="text-vermillion">
-                    ·
-                  </span>
-                  {m}
-                </li>
+                <li key={m}>{m}</li>
               ))}
             </ul>
           </Reveal>

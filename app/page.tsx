@@ -33,7 +33,7 @@ export default function HomePage() {
             name: "atelierwebfrance",
             alternateName: "Atelier Web France",
             description:
-              "Studio web indépendant qui intervient dans toute la France — création de sites internet professionnels, pas chers et sur-mesure, livrés rapidement, pour TPE, PME, indépendants et associations. Référencement Google.",
+              "Studio web indépendant qui intervient dans toute la France : création de sites internet professionnels, pas chers et sur-mesure, livrés rapidement, pour TPE, PME, indépendants et associations. Référencement Google.",
             url: STUDIO.url,
             email: STUDIO.email,
             logo: {
@@ -63,14 +63,14 @@ export default function HomePage() {
               "Hébergement de site offert la première année",
             ],
             priceRange: "€",
-            slogan: "Site pro, pas cher, sur-mesure — livré rapidement.",
+            slogan: "Site pro, pas cher, sur-mesure, livré rapidement.",
             hasOfferCatalog: {
               "@type": "OfferCatalog",
               name: "Création de sites internet & Référencement",
               itemListElement: [
                 {
                   "@type": "Offer",
-                  name: "Pack Starter — Site one-page sur-mesure",
+                  name: "Pack Starter : site one-page sur-mesure",
                   description:
                     "Site internet pro pas cher, livré rapidement, pour auto-entrepreneurs et indépendants.",
                   price: "349",
@@ -78,7 +78,7 @@ export default function HomePage() {
                 },
                 {
                   "@type": "Offer",
-                  name: "Pack Business — Site multi-pages (4 à 6 pages)",
+                  name: "Pack Business : site multi-pages (4 à 6 pages)",
                   description:
                     "Site vitrine sur-mesure pour TPE, artisans, associations et restaurants qui veulent des clients locaux.",
                   price: "749",
@@ -86,7 +86,7 @@ export default function HomePage() {
                 },
                 {
                   "@type": "Offer",
-                  name: "Pack Sur-mesure — Projet spécifique",
+                  name: "Pack Sur mesure : projet spécifique",
                   description:
                     "Site internet entièrement sur-mesure adapté à votre projet, sur devis gratuit. Hébergement et HTTPS offerts la première année.",
                   priceCurrency: "EUR",
@@ -101,7 +101,7 @@ export default function HomePage() {
                 },
                 {
                   "@type": "Offer",
-                  name: "Newsletter Brevo — Mise en place",
+                  name: "Newsletter Brevo : mise en place",
                   description:
                     "Compte Brevo à votre nom, formulaire d'inscription intégré au site et protégé des robots, modèle d'email à vos couleurs et authentification SPF, DKIM et DMARC. Double opt-in conforme RGPD, sans abonnement.",
                   price: "139",

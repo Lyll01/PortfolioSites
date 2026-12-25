@@ -5,7 +5,7 @@ import { LegalPage, LegalBlock } from "../components/layout/LegalPage";
 import { STUDIO } from "../data/navigation";
 
 export const metadata: Metadata = {
-  title: "Mentions légales — atelierwebfrance",
+  title: "Mentions légales",
   description:
     "Mentions légales du site atelierwebfrance : éditeur, hébergeur et propriété intellectuelle.",
   robots: { index: false, follow: true },
@@ -17,12 +17,7 @@ export default function MentionsLegalesPage() {
       <Header />
       <main>
         <LegalPage
-          eyebrow="INFORMATIONS LÉGALES"
-          title={
-            <>
-              Mentions <em className="italic-display">légales</em>
-            </>
-          }
+          title="Mentions légales"
           updatedAt="20 août 2026"
         >
           <LegalBlock title="Éditeur du site">
@@ -141,7 +136,7 @@ export default function MentionsLegalesPage() {
 
           <LegalBlock title="Données personnelles">
             <p>
-              Le traitement de vos données personnelles est détaillé dans notre{" "}
+              Le traitement de vos données personnelles est détaillé dans la{" "}
               <a
                 href="/confidentialite"
                 className="text-vermillion hover:underline"

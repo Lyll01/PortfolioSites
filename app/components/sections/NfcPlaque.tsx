@@ -28,19 +28,16 @@ export function NfcPlaque() {
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-4 border-b border-cream/15 pb-5">
               <div>
-                <p className="mono-label !text-vermillion">NOUVEAU · À LA CARTE</p>
+                <p className="small-label !text-vermillion">{PLAQUE.tagline}</p>
                 <h3 className="font-display mt-2 text-3xl text-cream lg:text-4xl">
-                  {PLAQUE.name}{" "}
-                  <em className="italic-display text-vermillion">
-                    {PLAQUE.italic}
-                  </em>
+                  {PLAQUE.name}
                 </h3>
               </div>
-              <div className="w-full text-left sm:w-auto sm:text-right">
+              <div className="w-full">
                 <p className="font-display text-4xl text-vermillion lg:text-5xl">
                   {PLAQUE.price}
                 </p>
-                <p className="mono-label mt-1 !text-cream/45">
+                <p className="small-label mt-1 !text-cream/45">
                   {PLAQUE.priceNote}
                 </p>
               </div>
@@ -60,8 +57,8 @@ export function NfcPlaque() {
             </dl>
 
             <div className="mt-8 border-t border-cream/15 pt-6">
-              <p className="mono-label !text-cream/50">
-                INCLUS DANS LES {PLAQUE.price}
+              <p className="small-label !text-cream/50">
+                Compris dans les {PLAQUE.price}
               </p>
               <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {PLAQUE.included.map((item) => (
@@ -256,24 +253,22 @@ function PlaqueIllustration() {
           <text
             x="-26"
             y="311"
-            className="font-mono"
-            fontSize="9"
-            letterSpacing="1.4"
+            className="font-sans"
+            fontSize="12"
             fill="#131311"
             fillOpacity="0.6"
           >
-            APPROCHEZ
+            Approchez
           </text>
           <text
             x="-26"
             y="325"
-            className="font-mono"
-            fontSize="9"
-            letterSpacing="1.4"
+            className="font-sans"
+            fontSize="12"
             fill="#131311"
             fillOpacity="0.6"
           >
-            VOTRE TÉLÉPHONE
+            votre téléphone
           </text>
         </g>
       </g>

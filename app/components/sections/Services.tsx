@@ -26,17 +26,17 @@ export function Services() {
       highlight: false,
     })),
     {
-      label: `${NFC_REVIEW_PLAQUE.name} ${NFC_REVIEW_PLAQUE.italic}`,
+      label: NFC_REVIEW_PLAQUE.name,
       price: NFC_REVIEW_PLAQUE.price,
       highlight: false,
     },
     {
-      label: `${NEWSLETTER_BREVO.name} ${NEWSLETTER_BREVO.italic}`,
+      label: NEWSLETTER_BREVO.name,
       price: NEWSLETTER_BREVO.price,
       highlight: true,
     },
     ...RECURRING_PLANS.map((p) => ({
-      label: `${p.name} ${p.italic}`,
+      label: p.name,
       price: p.price,
       highlight: false,
     })),
@@ -46,21 +46,15 @@ export function Services() {
     <section id="services" className="bg-ink py-24 text-cream lg:py-40">
       <Container>
         <SectionHeader
-          eyebrow="LES OFFRES · EN DEUX TEMPS"
-          title={
-            <>
-              D&apos;abord le site, ensuite{" "}
-              <em className="italic-display">on le fait vivre</em>.
-            </>
-          }
-          intro="Un site vitrine livré clé en main — hébergement offert la première année —, puis un abonnement mensuel pour rester en ligne et être trouvé sur Google. Tarifs transparents : la création se paie une fois, sans engagement."
+          title="Trois formules pour créer votre site"
+          intro="La création se paie une seule fois, et l'hébergement est offert la première année. Ensuite, vous choisissez : l'hébergement seul à 59 €/an, ou un abonnement mensuel qui comprend aussi le suivi du site."
           theme="dark"
         />
 
         {/* Les 3 packs de création */}
         <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:mt-20 lg:grid-cols-3 lg:gap-8">
           {SERVICES.map((service, i) => (
-            <Reveal key={service.number} delay={i * 100} as="article">
+            <Reveal key={service.title} delay={i * 100} as="article">
               <ServiceCard service={service} ctaHref="#contact" />
             </Reveal>
           ))}
@@ -94,8 +88,8 @@ export function Services() {
           <div className="mt-12 border-t border-cream/15 pt-10 lg:mt-16">
             <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
               <div className="max-w-xl">
-                <p className="mono-label !text-cream/50">
-                  AUSSI DISPONIBLES
+                <p className="small-label !text-cream/50">
+                  Aussi disponibles
                 </p>
                 <ul className="mt-5 space-y-3">
                   {alsoAvailable.map((item) => (
@@ -106,7 +100,7 @@ export function Services() {
                       <span className="text-cream/85">
                         {item.label}
                         {item.highlight && (
-                          <span className="ml-2 border border-vermillion/50 px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-vermillion">
+                          <span className="ml-2 border border-vermillion/50 px-1.5 py-0.5 text-xs text-vermillion">
                             Nouveau
                           </span>
                         )}
@@ -118,10 +112,8 @@ export function Services() {
                   ))}
                 </ul>
                 <p className="mt-5 text-sm text-cream/55">
-                  Refonte, fiche Google Business, plaque NFC pour collecter des
-                  avis, newsletter clé en main, modifications à l&apos;acte et
-                  abonnements mensuels : tout est détaillé, prix
-                  compris.
+                  Le contenu de chaque prestation et le prix des modifications
+                  ponctuelles sont détaillés sur la page tarifs.
                 </p>
               </div>
 

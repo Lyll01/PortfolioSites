@@ -7,9 +7,9 @@ export const STATS: Stat[] = [
   {
     value: "5 à 7",
     label:
-      "nouveaux clients par mois pour Cathy, coiffeuse à domicile (1 à 2 avant le site)",
+      "Nouveaux clients par mois pour Cathy, coiffeuse à domicile (1 à 2 avant le site)",
   },
-  { value: "< 48h", label: "temps de réponse moyen" },
+  { value: "< 48h", label: "Temps de réponse moyen" },
 ];
 
 export type Testimonial = {
@@ -31,9 +31,4 @@ export const TESTIMONIALS: Testimonial[] = [
   author: "Cathy D.",
   role: "Coiffeuse à domicile, Toulouse",
 },
-];
-
-export const CLIENT_LOGOS: string[] = [
-  "Belfield Festival",
-  "Cathy coiffure à domicile",
 ];

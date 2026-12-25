@@ -9,7 +9,7 @@ import { STUDIO } from "../data/navigation";
 import { FAQ_ITEMS } from "../data/faq";
 
 const TITLE =
-  "Tarifs création de site internet — à partir de 349 €";
+  "Tarifs création de site internet, à partir de 349 €";
 const DESCRIPTION =
   "Tarifs clairs et sans surprise : site one-page à 349 €, site vitrine 4 à 6 pages à 749 €, refonte dès 299 €, fiche Google Business à 99 €, newsletter Brevo à 139 € et abonnements dès 12 €/mois. Hébergement offert la première année.";
 
@@ -33,15 +33,8 @@ export default function TarifsPage() {
       <Header />
       <main>
         <PageHero
-          eyebrow="TARIFS · CRÉATION & ABONNEMENTS"
-          title={
-            <>
-              Des prix{" "}
-              <em className="italic-display">annoncés d&apos;avance</em>, du
-              premier au dernier euro.
-            </>
-          }
-          intro="Deux temps, deux logiques : la création du site se paie une fois, le suivi et la visibilité se pilotent au mois. Tout est listé ci-dessous, options et modifications comprises."
+          title="Les tarifs, prestation par prestation"
+          intro="La création du site se paie une seule fois. Le suivi et la visibilité sur Google sont proposés en abonnement mensuel. Vous trouverez aussi le prix des options et des modifications."
           meta={[
             "Site one-page à 349 €",
             "Site vitrine à 749 €",

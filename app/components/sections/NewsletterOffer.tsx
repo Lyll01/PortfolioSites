@@ -21,17 +21,14 @@ export function NewsletterOffer() {
         <div className="grid grid-cols-1 gap-10 p-7 lg:grid-cols-12 lg:gap-14 lg:p-10">
           {/* Identité, prix, promesse */}
           <div className="lg:col-span-5">
-            <p className="mono-label !text-cream/50">{NEWSLETTER.tagline}</p>
+            <p className="small-label !text-cream/50">{NEWSLETTER.tagline}</p>
             <h3 className="font-display mt-2 text-3xl text-cream lg:text-4xl">
-              {NEWSLETTER.name}{" "}
-              <em className="italic-display text-vermillion">
-                {NEWSLETTER.italic}
-              </em>
+              {NEWSLETTER.name}
             </h3>
             <p className="font-display mt-5 text-4xl text-vermillion lg:text-5xl">
               {NEWSLETTER.price}
             </p>
-            <p className="mono-label mt-1 !text-cream/45">
+            <p className="small-label mt-1 !text-cream/45">
               {NEWSLETTER.priceNote}
             </p>
             <p className="mt-6 leading-relaxed text-cream/80">
@@ -53,8 +50,8 @@ export function NewsletterOffer() {
             </dl>
 
             <div className="mt-8 border-t border-cream/15 pt-6">
-              <p className="mono-label !text-cream/50">
-                INCLUS DANS LES {NEWSLETTER.price}
+              <p className="small-label !text-cream/50">
+                Compris dans les {NEWSLETTER.price}
               </p>
               <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {NEWSLETTER.included.map((item) => (

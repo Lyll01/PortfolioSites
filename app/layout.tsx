@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import {
   Fraunces,
   Geist,
-  JetBrains_Mono,
   Instrument_Serif,
 } from "next/font/google";
 import "./globals.css";
@@ -26,12 +25,6 @@ const geist = Geist({
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
-  display: "swap",
-});
-
 const instrument = Instrument_Serif({
   weight: "400",
   style: "italic",
@@ -51,7 +44,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s · atelierwebfrance",
+    template: "%s | atelierwebfrance",
   },
   description: SITE_DESCRIPTION,
   keywords: [
@@ -137,7 +130,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${fraunces.variable} ${geist.variable} ${jetbrains.variable} ${instrument.variable}`}
+      className={`${fraunces.variable} ${geist.variable} ${instrument.variable}`}
     >
       <head>
         {/* Consent Mode v2 : « denied » par défaut, avant tout autre script. */}

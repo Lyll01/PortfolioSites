@@ -1,7 +1,5 @@
 export type Service = {
-  number: string;
   title: string;
-  italic: string;
   tagline: string;
   description: string;
   deliverables: string[];
@@ -13,12 +11,10 @@ export type Service = {
 
 export const SERVICES: Service[] = [
   {
-    number: "01",
-    title: "Pack",
-    italic: "Starter",
-    tagline: "PRÉSENCE ESSENTIELLE",
+    title: "Pack Starter",
+    tagline: "Pour démarrer sur internet",
     description:
-      "Pour auto-entrepreneurs et débutants qui veulent exister sur internet — vite, simplement, sans se ruiner.",
+      "Pour auto-entrepreneurs et débutants qui veulent un site rapidement, sans se ruiner.",
     deliverables: [
       "Site one-page sur-mesure",
       "Sections : présentation, services, zone d'intervention, contact",
@@ -30,13 +26,11 @@ export const SERVICES: Service[] = [
       "2 allers-retours de corrections",
     ],
     price: "349 €",
-    delay: "Sous 7 jours",
+    delay: "Livré sous 7 jours",
   },
   {
-    number: "02",
-    title: "Pack",
-    italic: "Business",
-    tagline: "SITE VITRINE COMPLET",
+    title: "Pack Business",
+    tagline: "Site vitrine complet",
     description:
       "Pour TPE, artisans, associations et restaurants qui veulent générer des clients locaux avec un vrai site multi-pages.",
     deliverables: [
@@ -49,16 +43,14 @@ export const SERVICES: Service[] = [
       "3 allers-retours de corrections",
     ],
     price: "749 €",
-    delay: "1 à 3 semaines",
+    delay: "Livré en 1 à 3 semaines",
     featured: true,
   },
   {
-    number: "03",
-    title: "Pack",
-    italic: "Sur mesure",
-    tagline: "PROJET SPÉCIFIQUE",
+    title: "Pack Sur mesure",
+    tagline: "Projet spécifique",
     description:
-      "Votre projet sort du cadre des packs ? On en parle pour vous proposer une solution vraiment adaptée.",
+      "Votre projet sort du cadre des packs ? Parlons-en, je vous proposerai une solution adaptée.",
     deliverables: [
       "Évaluation gratuite de votre besoin",
       "Devis détaillé et transparent",
@@ -68,17 +60,15 @@ export const SERVICES: Service[] = [
       "Accompagnement de bout en bout",
     ],
     price: "Sur devis",
-    delay: "À définir ensemble",
+    delay: "Délai à définir ensemble",
     custom: true,
   },
   //Bientot. dispo
   // {
-  //   number: "04",
-  //   title: "Pack",
-  //   italic: "Pro",
-  //   tagline: "MARQUE & AUTONOMIE",
+  //   title: "Pack Pro",
+  //   tagline: "Marque et autonomie",
   //   description:
-  //     "Pour PME, marques et entreprises qui veulent un site qui marque les esprits — et garder la main pour le faire évoluer eux-mêmes.",
+  //     "Pour PME, marques et entreprises qui veulent un site qui marque les esprits et garder la main pour le faire évoluer eux-mêmes.",
   //   deliverables: [
   //     "Jusqu'à 10 pages, design 100% sur-mesure",
   //     "Animations et micro-interactions soignées",
@@ -120,7 +110,7 @@ export const EXTRA_SERVICES: ExtraService[] = [
     price: "299 €",
     pricePrefix: "À partir de",
     description:
-      "Votre site est daté, lent ou pas responsive ? On le repense entièrement : design moderne, mobile, et plus rapide.",
+      "Votre site est daté, lent ou pas responsive ? Je le refais entièrement, avec un design actuel, adapté au mobile et plus rapide.",
   },
   {
     label: "Fiche Google Business & Google Maps",
@@ -183,7 +173,6 @@ export const MODIFICATIONS_NOTE =
 // Abonnements mensuels Essentiel et Visibilité locale (le 2e temps de l'offre)
 export type RecurringPlan = {
   name: string;
-  italic: string;
   tagline: string;
   price: string;
   /** Durée d'engagement affichée sous le prix (ex. "Engagement 6 mois minimum"). */
@@ -197,8 +186,7 @@ export type RecurringPlan = {
 
 export const RECURRING_PLANS: RecurringPlan[] = [
   {
-    name: "Abonnement",
-    italic: "Essentiel",
+    name: "Abonnement Essentiel",
     tagline: "Votre site hébergé, sauvegardé et suivi",
     price: "12 €/mois",
     commitment: "Sans engagement",
@@ -214,14 +202,13 @@ export const RECURRING_PLANS: RecurringPlan[] = [
       "Votre site reste en ligne et en bonne santé, et chaque évolution vous revient moins cher.",
   },
   {
-    name: "Visibilité",
-    italic: "locale",
+    name: "Visibilité locale",
     tagline: "Votre présence locale en place sur Google",
     price: "29 €/mois",
     commitment: "Engagement 6 mois minimum",
     included: [
       "Tout l'abonnement Essentiel",
-      "Création & optimisation de votre fiche Google Business Profile (Google Maps + recherche) — offerte",
+      "Création et optimisation de votre fiche Google Business Profile offertes (Google Maps et recherche)",
       "Plaque NFC Avis Google offerte",
       "Configuration de votre adresse email professionnelle (contact@votre-domaine.fr) sur Zimbra Mail d'OVHcloud",
       "Modifications réalisées en priorité",
@@ -237,7 +224,6 @@ export const RECURRING_PLANS: RecurringPlan[] = [
 // (plaque NFC, newsletter Brevo).
 export type FeaturedProduct = {
   name: string;
-  italic: string;
   tagline: string;
   price: string;
   priceNote: string;
@@ -248,25 +234,24 @@ export type FeaturedProduct = {
 };
 
 export const NFC_REVIEW_PLAQUE: FeaturedProduct = {
-  name: "Plaque NFC",
-  italic: "Avis Google",
-  tagline: "PLUS D'AVIS, SANS AVOIR À LES DEMANDER",
+  name: "Plaque NFC Avis Google",
+  tagline: "Nouveau",
   price: "39 €",
-  priceNote: "Livrée configurée · sans abonnement",
+  priceNote: "Livrée configurée, sans abonnement",
   intro:
-    "Vos clients contents ne laissent presque jamais d'avis. Pas par mauvaise volonté : il faut chercher votre fiche, se connecter, trouver le bouton. La plaque supprime toutes ces étapes. Le client pose son téléphone dessus, la page d'avis de votre fiche Google s'ouvre. Il ne lui reste qu'à mettre les étoiles.",
+    "Beaucoup de clients satisfaits ne laissent pas d'avis parce qu'il faut chercher votre fiche, se connecter et trouver le bouton. Avec la plaque, le client pose son téléphone dessus et la page d'avis de votre fiche Google s'ouvre directement.",
   benefits: [
     {
-      title: "Un geste, pas une démarche",
-      text: "Rien à installer, aucun QR code à cadrer, aucune adresse à taper. Le téléphone touche la plaque, la page s'ouvre. iPhone comme Android.",
+      title: "Rien à installer",
+      text: "Le client n'a pas de QR code à cadrer ni d'adresse à taper. La plaque fonctionne avec les iPhone et les téléphones Android.",
     },
     {
-      title: "Des avis qui font monter votre fiche",
-      text: "Le nombre et la fraîcheur des avis pèsent lourd dans le classement Google local. Chaque nouvel avis renforce votre position sur les recherches de votre secteur.",
+      title: "Une fiche mieux classée",
+      text: "Google tient compte du nombre d'avis et de leur date dans son classement local. En recevoir régulièrement aide votre fiche à remonter.",
     },
     {
-      title: "Posée là où ça compte",
-      text: "Acrylique avec adhésif fort au dos : comptoir, caisse, table, vitrine, tableau de bord. Vous la collez une fois, elle travaille tous les jours.",
+      title: "Facile à poser",
+      text: "Elle est en acrylique, avec un adhésif fort au dos. Vous pouvez la coller sur un comptoir, une table, une vitrine ou un tableau de bord.",
     },
   ],
   included: [
@@ -275,29 +260,28 @@ export const NFC_REVIEW_PLAQUE: FeaturedProduct = {
     "Testée sur iPhone et Android avant l'envoi",
     "Reprogrammable si votre fiche évolue",
   ],
-  note: "Nécessite une fiche Google Business active. Vous n'en avez pas ? Nous la créons et l'optimisons pour 99 €. Fiche et plaque sont offertes avec l'abonnement Visibilité locale.",
+  note: "Nécessite une fiche Google Business active. Vous n'en avez pas ? Je la crée et l'optimise pour 99 €. Fiche et plaque sont offertes avec l'abonnement Visibilité locale.",
 };
 
 export const NEWSLETTER_BREVO: FeaturedProduct = {
-  name: "Newsletter",
-  italic: "Brevo",
-  tagline: "À LA CARTE · EMAILING",
+  name: "Newsletter Brevo",
+  tagline: "Emailing",
   price: "139 €",
-  priceNote: "Mise en place unique · sans abonnement",
+  priceNote: "Mise en place unique, sans abonnement",
   intro:
-    "Sur les réseaux sociaux, votre audience ne vous appartient pas : l'algorithme décide qui vous lit. Une liste d'emails, elle, est à vous. On met tout en place — compte Brevo, formulaire d'inscription sur votre site, modèle d'email à vos couleurs, réglages techniques pour arriver en boîte de réception. Ensuite, vous écrivez et vous envoyez quand vous le voulez.",
+    "Une newsletter vous permet de garder le contact avec vos clients sans dépendre des réseaux sociaux. Je crée votre compte Brevo, j'ajoute le formulaire d'inscription à votre site, je prépare un modèle d'email à vos couleurs et je m'occupe des réglages techniques. Vous écrivez et envoyez ensuite vos campagnes quand vous le voulez.",
   benefits: [
     {
-      title: "Un canal qui vous appartient",
-      text: "Vos clients s'inscrivent depuis votre site. Vous les contactez directement, sans dépendre d'une plateforme ni payer pour être vu.",
+      title: "Une liste à vous",
+      text: "Vos clients s'inscrivent depuis votre site. Vous les contactez directement, sans payer pour être vu.",
     },
     {
-      title: "Vos emails arrivent vraiment",
-      text: "SPF, DKIM et DMARC configurés sur votre domaine, expéditeur à votre nom, formulaire protégé des robots : une liste propre, et des envois qui atterrissent en boîte de réception plutôt qu'en spam.",
+      title: "Moins de spam",
+      text: "SPF, DKIM et DMARC sont configurés sur votre domaine et le formulaire est protégé des robots. Vos envois ont ainsi plus de chances d'arriver en boîte de réception.",
     },
     {
-      title: "Conforme dès le départ",
-      text: "Double opt-in, preuve du consentement et désinscription en un clic : le volet RGPD est traité à l'installation, pas après coup.",
+      title: "Conforme au RGPD",
+      text: "Le double opt-in, la preuve du consentement et la désinscription en un clic sont en place dès l'installation.",
     },
   ],
   included: [
@@ -309,5 +293,5 @@ export const NEWSLETTER_BREVO: FeaturedProduct = {
     "Double opt-in et désinscription conformes RGPD",
     "Prise en main pour envoyer votre première campagne",
   ],
-  note: "Mise en place uniquement : la rédaction et l'envoi de vos campagnes restent de votre côté. Le compte reste votre propriété, et la formule gratuite de Brevo suffit à la plupart de nos clients.",
+  note: "Mise en place uniquement : la rédaction et l'envoi de vos campagnes restent de votre côté. Le compte reste votre propriété, et la formule gratuite de Brevo suffit dans la plupart des cas.",
 };

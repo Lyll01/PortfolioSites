@@ -8,7 +8,7 @@ import { Contact } from "../components/sections/Contact";
 import { STUDIO } from "../data/navigation";
 import { CASES } from "../data/cases";
 
-const TITLE = "Réalisations — exemples de sites internet créés sur-mesure";
+const TITLE = "Réalisations : exemples de sites internet créés sur-mesure";
 const DESCRIPTION =
   "Exemples concrets de sites internet créés pour des associations, artisans et indépendants : contexte du projet, services mobilisés et résultats chiffrés avant/après.";
 
@@ -32,16 +32,8 @@ export default function RealisationsPage() {
       <Header />
       <main>
         <PageHero
-          eyebrow={`RÉALISATIONS · ${CASES.length
-            .toString()
-            .padStart(2, "0")} PROJETS`}
-          title={
-            <>
-              Des projets livrés, et{" "}
-              <em className="italic-display">ce qu&apos;ils ont changé</em>.
-            </>
-          }
-          intro="Chaque projet est présenté avec son contexte, les services mobilisés et les résultats mesurés avant/après. Les sites sont en ligne : vous pouvez les visiter."
+          title="Les sites que j'ai créés et leurs résultats"
+          intro="Pour chaque projet, vous trouverez le contexte, le travail réalisé et les chiffres avant/après. Les sites sont en ligne et vous pouvez les visiter."
         />
         <Cases showHeader={false} />
         <Testimonials />
@@ -57,7 +49,7 @@ export default function RealisationsPage() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             "@id": `${STUDIO.url}/realisations/#realisations`,
-            name: "Réalisations — atelierwebfrance",
+            name: "Réalisations atelierwebfrance",
             description: DESCRIPTION,
             url: `${STUDIO.url}/realisations/`,
             mainEntity: {
@@ -65,7 +57,7 @@ export default function RealisationsPage() {
               itemListElement: CASES.map((c, i) => ({
                 "@type": "ListItem",
                 position: i + 1,
-                name: `${c.client} — ${c.title}`,
+                name: `${c.client} : ${c.title}`,
                 description: c.description,
                 ...(c.link ? { url: c.link } : {}),
               })),

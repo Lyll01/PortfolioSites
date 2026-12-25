@@ -5,7 +5,7 @@ import { LegalPage, LegalBlock } from "../components/layout/LegalPage";
 import { STUDIO } from "../data/navigation";
 
 export const metadata: Metadata = {
-  title: "Conditions générales de vente — atelierwebfrance",
+  title: "Conditions générales de vente",
   description:
     "Conditions générales de vente d'atelierwebfrance : prestations de création, d'hébergement et de maintenance de sites web.",
   robots: { index: false, follow: true },
@@ -17,12 +17,7 @@ export default function CgvPage() {
       <Header />
       <main>
         <LegalPage
-          eyebrow="CONDITIONS GÉNÉRALES DE VENTE"
-          title={
-            <>
-              Conditions générales de <em className="italic-display">vente</em>
-            </>
-          }
+          title="Conditions générales de vente"
           updatedAt="23 décembre 2026"
         >
           <LegalBlock title="Préambule">
@@ -246,7 +241,7 @@ export default function CgvPage() {
               prestations, met en œuvre des mesures de sécurité appropriées, et
               recourt à des sous-traitants ultérieurs (notamment l&apos;hébergeur
               et l&apos;outil de formulaire de contact). Les modalités de
-              traitement sont détaillées dans notre{" "}
+              traitement sont détaillées dans la{" "}
               <a
                 href="/confidentialite"
                 className="text-vermillion hover:underline"
@@ -288,15 +283,18 @@ export default function CgvPage() {
             </p>
             <blockquote className="border-l-2 border-ink/20 pl-4 text-sm italic">
               <p>
-                À l&apos;attention de {STUDIO.legalName} — {STUDIO.displayName},{" "}
-                {STUDIO.address} — {STUDIO.email}
+                À l&apos;attention de {STUDIO.legalName}, {STUDIO.displayName},{" "}
+                {STUDIO.address}, {STUDIO.email}
               </p>
               <p>
                 Je vous notifie par la présente ma rétractation du contrat
                 portant sur la prestation de services ci-dessous : […]
               </p>
-              <p>Commandé le : […] — Nom du Client : […] — Adresse : […]</p>
-              <p>Date : […] — Signature (si notification papier) : […]</p>
+              <p>Commandé le : […]</p>
+              <p>Nom du Client : […]</p>
+              <p>Adresse : […]</p>
+              <p>Date : […]</p>
+              <p>Signature (si notification papier) : […]</p>
             </blockquote>
           </LegalBlock>
 

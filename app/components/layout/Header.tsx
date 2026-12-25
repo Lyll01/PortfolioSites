@@ -106,7 +106,7 @@ export function Header() {
           >
             <Link
               href="/"
-              aria-label="AtelierWebFrance — Accueil"
+              aria-label="AtelierWebFrance, accueil"
               className="transition-opacity hover:opacity-70"
             >
               <Wordmark size="md" />
@@ -181,7 +181,7 @@ export function Header() {
             <div className="flex h-16 items-center justify-between">
               <Link
                 href="/"
-                aria-label="AtelierWebFrance — Accueil"
+                aria-label="AtelierWebFrance, accueil"
                 onClick={() => setOpen(false)}
               >
                 <Wordmark size="md" />

@@ -5,12 +5,10 @@ export type CaseResult = {
 };
 
 export type Case = {
-  number: string;
   client: string;
   sector: string;
   year: string;
   title: string;
-  italic?: string;
   description: string;
   services: string[];
   results: CaseResult[];
@@ -20,25 +18,23 @@ export type Case = {
 
 export const CASES: Case[] = [
   {
-    number: "01",
     client: "Festival Belfield",
     sector: "Association culturelle",
     year: "2025",
-    title: "Création site et Référencement",
-    italic: "local",
+    title: "Création du site et référencement local",
     description:
-      "Un festival qui n'avait pas de site web a vu sa visibilité et sa crédibilité grandir grâce à un site sur-mesure dans leur univers, et un référencement dans toute la région pour attirer de nouveaux festivaliers.",
-    services: ["Pack Business", "Visibilité locale", "Option: Newsletter"],
+      "Le festival n'avait pas de site web. J'ai créé un site sur-mesure qui reprend son univers, puis travaillé son référencement dans la région pour attirer de nouveaux festivaliers.",
+    services: ["Pack Business", "Visibilité locale", "Option newsletter"],
     results: [
   {
     label: "Visites du site",
-    before: "0 / mois",
-    after: "1800 / mois"
+    before: "0 par mois",
+    after: "1 800 par mois"
   },
   {
     label: "Visibilité Google",
-    before: "non visible",
-    after: "présent sur recherches locales + Google Events"
+    before: "Non visible",
+    after: "Présent dans les recherches locales et Google Events"
   }
 ],
     image: {
@@ -50,25 +46,23 @@ export const CASES: Case[] = [
     link: "https://belfield-festival.fr/",
   },
   {
-    number: "02",
-    client: "Cathy — coiffeuse à domicile",
+    client: "Cathy, coiffeuse à domicile",
     sector: "Indépendante locale",
     year: "2025",
-    title: "Site vitrine",
-    italic: "Google Business",
+    title: "Site vitrine et fiche Google Business",
     description:
-      "Une artisane qui voulait sortir des annuaires. Site simple, rapide, design soigné, et un travail de référencement local autour de Toulouse pour transformer chaque recherche en appel.",
+      "Cathy ne voulait plus dépendre des annuaires. Je lui ai créé un site simple et rapide, et j'ai travaillé son référencement local autour de Toulouse pour qu'on la trouve et qu'on l'appelle.",
     services: ["Pack Starter", "Visibilité locale", "Fiche Google Business"],
     results: [
   {
-    label: "Nouveau clients",
-    before: "1–2 / mois",
-    after: "5-7 / mois"
+    label: "Nouveaux clients",
+    before: "1 à 2 par mois",
+    after: "5 à 7 par mois"
   },
   {
     label: "Position sur Google",
     before: "Non positionnée",
-    after: "Présente sur recherches locales (coiffeuse + ville)"
+    after: "Présente dans les recherches locales (coiffeuse + ville)"
   }
 ],
     image: {

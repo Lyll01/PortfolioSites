@@ -1,9 +1,7 @@
 import { Container } from "../ui/Container";
 import { Button } from "../ui/Button";
 import { Reveal } from "../ui/Reveal";
-import { Eyebrow } from "../ui/Eyebrow";
 import { ValueProps } from "../ui/ValueProps";
-import { Wordmark } from "../ui/Wordmark";
 
 const AUDIENCES = [
   "PME",
@@ -24,34 +22,15 @@ export function Hero() {
           {/* Main content */}
           <div className="lg:col-span-9">
             <Reveal>
-              <div className="flex items-center gap-3">
-                <Wordmark size="sm" />
-                <span className="h-px w-12 bg-ink/20" aria-hidden />
-                <Eyebrow className="!mt-0">
-                  POUR LES PME · ASSOS · INDÉPENDANTS
-                </Eyebrow>
-              </div>
-            </Reveal>
-
-            <Reveal delay={120}>
-              <h1 className="display mt-8 text-5xl text-ink sm:text-6xl lg:text-[88px] xl:text-[104px]">
-                Site internet pro,{" "}
-                <em className="italic-display text-ink/95">pas cher</em> et
-                sur-mesure qui amène{" "}
-                <span className="relative inline-block">
-                  vraiment
-                  <span
-                    aria-hidden
-                    className="absolute -bottom-1 left-0 right-0 h-[3px] bg-vermillion"
-                  />
-                </span>{" "}
+              <h1 className="display text-5xl text-ink sm:text-6xl lg:text-[88px] xl:text-[104px]">
+                Site internet pro, pas cher et sur-mesure qui amène vraiment
                 des clients.
               </h1>
             </Reveal>
 
             <Reveal delay={280}>
               <div className="mt-10 flex flex-col gap-4">
-                <span className="mono-label text-ash">
+                <span className="small-label text-ash">
                   C&apos;est fait pour vous si vous êtes&nbsp;:
                 </span>
                 <ul className="flex flex-wrap gap-2.5">
@@ -69,9 +48,9 @@ export function Hero() {
 
             <Reveal delay={400}>
               <p className="mt-8 max-w-[560px] text-lg leading-relaxed text-ink-soft md:text-xl">
-                Conception, design, développement et référencement Google pour
-                ceux qui veulent un site dont ils sont fiers — à prix
-                accessible, livré rapidement, partout en France.
+                Je m&apos;occupe de la conception, du design, du développement et
+                du référencement Google. Vous avez un site à votre image, à un
+                prix accessible et livré rapidement, partout en France.
               </p>
             </Reveal>
 
@@ -92,17 +71,17 @@ export function Hero() {
             <Reveal delay={560}>
               <dl className="flex flex-col gap-8 border-t border-ink/15 pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
                 <div>
-                  <dt className="mono-label">Zone d&apos;intervention</dt>
+                  <dt className="small-label">Zone d&apos;intervention</dt>
                   <dd className="mt-2 text-sm text-ink">Toute la France</dd>
                 </div>
                 <div>
-                  <dt className="mono-label">Rendez-vous</dt>
+                  <dt className="small-label">Rendez-vous</dt>
                   <dd className="mt-2 text-sm text-ink">
                     En visio ou par téléphone
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono-label">Devis</dt>
+                  <dt className="small-label">Devis</dt>
                   <dd className="mt-2 text-sm text-ink">
                     Gratuit, sans engagement
                   </dd>

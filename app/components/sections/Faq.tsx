@@ -12,13 +12,7 @@ export function Faq() {
     <section id="faq" className="scroll-mt-20 bg-bone-deep py-24 lg:py-32">
       <Container>
         <SectionHeader
-          eyebrow="QUESTIONS FRÉQUENTES"
-          title={
-            <>
-              Ce qu&apos;on nous demande{" "}
-              <em className="italic-display">le plus souvent</em>.
-            </>
-          }
+          title="Questions fréquentes"
         />
 
         <dl className="mt-16 max-w-3xl lg:mt-20">

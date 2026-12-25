@@ -86,9 +86,9 @@ export function CookieBanner() {
         <div className="text-sm leading-relaxed text-ink-soft">
           <p className="font-medium text-ink">Cookies de mesure d&apos;audience</p>
           <p className="mt-1">
-            On mesure la fréquentation du site pour l&apos;améliorer. Rien
-            n&apos;est déposé sans ton accord, et tu peux changer d&apos;avis
-            quand tu veux.{" "}
+            Je mesure la fréquentation du site pour l&apos;améliorer. Rien
+            n&apos;est déposé sans votre accord, et vous pouvez changer d&apos;avis
+            à tout moment.{" "}
             <Link
               href="/confidentialite"
               className="text-vermillion underline underline-offset-2"

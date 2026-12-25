@@ -16,13 +16,7 @@ export function Cases({ showHeader = true }: { showHeader?: boolean }) {
       <Container>
         {showHeader && (
           <SectionHeader
-            eyebrow={`RÉALISATIONS · ${CASES.length.toString().padStart(2, "0")}`}
-            title={
-              <>
-                Des projets, des chiffres,{" "}
-                <em className="italic-display">des humains</em>.
-              </>
-            }
+            title="Mes dernières réalisations"
           />
         )}
 
@@ -32,7 +26,7 @@ export function Cases({ showHeader = true }: { showHeader?: boolean }) {
           }`}
         >
           {CASES.map((c, i) => (
-            <CaseRow key={c.number} case={c} reverse={i % 2 === 1} />
+            <CaseRow key={c.client} case={c} reverse={i % 2 === 1} />
           ))}
         </div>
       </Container>
@@ -49,18 +43,12 @@ export function CasesTeaser() {
     <section id="realisations" className="bg-bone py-24 lg:py-40">
       <Container>
         <SectionHeader
-          eyebrow={`RÉALISATIONS · ${CASES.length.toString().padStart(2, "0")}`}
-          title={
-            <>
-              Des projets, des chiffres,{" "}
-              <em className="italic-display">des humains</em>.
-            </>
-          }
+          title="Mes dernières réalisations"
         />
 
         <div className="mt-16 grid grid-cols-1 gap-10 md:grid-cols-2 lg:mt-20 lg:gap-12">
           {CASES.map((c, i) => (
-            <Reveal key={c.number} delay={i * 120} as="article">
+            <Reveal key={c.client} delay={i * 120} as="article">
               <CaseTeaserCard case={c} />
             </Reveal>
           ))}
@@ -69,8 +57,8 @@ export function CasesTeaser() {
         <Reveal>
           <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-ink/15 pt-8 sm:flex-row sm:items-center">
             <p className="text-ink-soft">
-              Le détail de chaque projet : contexte, chiffres avant/après et
-              services mobilisés.
+              Le contexte de chaque projet, le travail réalisé et les chiffres
+              avant/après.
             </p>
             <Link
               href="/realisations"
@@ -106,17 +94,17 @@ function CaseTeaserCard({ case: c }: { case: Case }) {
         />
       </div>
 
-      <span className="mono-label mt-6 block">
-        {c.number} · {c.sector} · {c.year}
+      <span className="small-label mt-6 block">
+        {c.sector}, {c.year}
       </span>
 
       <h3 className="display mt-3 text-2xl text-ink transition-colors group-hover:text-vermillion lg:text-3xl">
-        {c.title} {c.italic && <em className="italic-display">{c.italic}</em>}
+        {c.title}
       </h3>
 
       {headline && (
         <p className="mt-4 flex flex-wrap items-baseline gap-2 text-sm text-ash">
-          <span className="mono-label !text-ash">{headline.label}</span>
+          <span className="small-label !text-ash">{headline.label}</span>
           <span className="line-through decoration-1">{headline.before}</span>
           <ArrowRight
             size={14}
@@ -159,15 +147,12 @@ function CaseRow({ case: c, reverse }: { case: Case; reverse: boolean }) {
         delay={150}
         className={`lg:col-span-5 ${reverse ? "lg:order-1" : ""}`}
       >
-        <span className="mono-label">
-          {c.number} · {c.sector} · {c.year}
+        <span className="small-label">
+          {c.sector}, {c.year}
         </span>
 
         <h2 className="display mt-4 text-3xl text-ink lg:text-5xl">
-          {c.title}{" "}
-          {c.italic && (
-            <em className="italic-display">{c.italic}</em>
-          )}
+          {c.title}
         </h2>
 
         <p className="mt-6 text-base leading-relaxed text-ink-soft">
@@ -196,10 +181,10 @@ function CaseRow({ case: c, reverse }: { case: Case; reverse: boolean }) {
             href={c.link}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Voir le site live de ${c.client} (nouvel onglet)`}
+            aria-label={`Voir le site de ${c.client} (nouvel onglet)`}
             className="group mt-8 inline-flex items-center gap-2 text-vermillion transition-colors hover:text-vermillion-deep"
           >
-            Voir le site live{" "}
+            Voir le site{" "}
             <ExternalLink
               size={16}
               strokeWidth={1.5}
@@ -216,7 +201,7 @@ function ResultRow({ result }: { result: CaseResult }) {
   return (
     <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-4">
       <div>
-        <p className="mono-label !text-ash">{result.label} · avant</p>
+        <p className="small-label !text-ash">{result.label}, avant</p>
         <p className="font-display mt-2 text-xl text-ash line-through decoration-1 lg:text-2xl">
           {result.before}
         </p>
@@ -228,8 +213,8 @@ function ResultRow({ result }: { result: CaseResult }) {
         aria-hidden
       />
       <div>
-        <p className="mono-label !text-vermillion">après</p>
-        <p className="font-display mt-2 text-2xl text-ink lg:text-3xl">
+        <p className="small-label !text-vermillion">Après</p>
+        <p className="font-display mt-2 text-xl text-ink lg:text-2xl">
           {result.after}
         </p>
       </div>

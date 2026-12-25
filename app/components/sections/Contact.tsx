@@ -3,7 +3,6 @@
 import { useState, FormEvent } from "react";
 import { Check, Mail, MapPin } from "lucide-react";
 import { Container } from "../ui/Container";
-import { Eyebrow } from "../ui/Eyebrow";
 import { Reveal } from "../ui/Reveal";
 import { Button } from "../ui/Button";
 import { STUDIO } from "@/app/data/navigation";
@@ -18,7 +17,7 @@ type FormState = "idle" | "submitting" | "success" | "error";
 const REASSURANCES = [
   "Devis détaillé gratuit",
   "Pas d'engagement avant signature",
-  "Échange humain",
+  "Un seul interlocuteur du début à la fin",
 ];
 
 type ContactProps = {
@@ -44,25 +43,21 @@ export function Contact({ asPageHeader = false }: ContactProps = {}) {
           {/* Left: info */}
           <div className="lg:col-span-5">
             <Reveal>
-              <Eyebrow>CONTACT · RÉPONSE SOUS 48H</Eyebrow>
-            </Reveal>
-            <Reveal delay={80}>
-              <Heading className="display mt-6 text-4xl text-ink sm:text-5xl lg:text-6xl">
-                Parlons de votre{" "}
-                <em className="italic-display">projet</em>.
+              <Heading className="display text-4xl text-ink sm:text-5xl lg:text-6xl">
+                Parlons de votre projet
               </Heading>
             </Reveal>
             <Reveal delay={160}>
               <p className="mt-6 text-lg leading-relaxed text-ink-soft">
                 Décrivez votre besoin en quelques lignes. Je vous réponds
-                personnellement sous 48h ouvrées avec un premier retour clair.
+                personnellement sous 48h ouvrées avec un premier avis sur votre projet.
               </p>
             </Reveal>
 
             <Reveal delay={240}>
               <ul className="mt-10 space-y-6 border-t border-ink/15 pt-10">
                 <li>
-                  <p className="mono-label">Email direct</p>
+                  <p className="small-label">Email direct</p>
                   <a
                     href={`mailto:${STUDIO.email}`}
                     className="mt-2 inline-flex items-center gap-2 text-ink hover:text-vermillion"
@@ -72,13 +67,13 @@ export function Contact({ asPageHeader = false }: ContactProps = {}) {
                   </a>
                 </li>
                 <li>
-                  <p className="mono-label">Zone d&apos;intervention</p>
+                  <p className="small-label">Zone d&apos;intervention</p>
                   <p className="mt-2 inline-flex items-center gap-2 text-ink">
                     <MapPin size={16} strokeWidth={1.5} />
                     Toute la France
                   </p>
                   <p className="mt-1 text-xs text-ash">
-                    En visio ou par téléphone · studio basé à {STUDIO.city}
+                    En visio ou par téléphone. Studio basé à {STUDIO.city}.
                   </p>
                 </li>
               </ul>
@@ -279,7 +274,7 @@ function ContactForm() {
         <p className="mt-2">
           Vos données sont utilisées uniquement pour traiter votre demande et
           établir un éventuel devis (exécution de mesures précontractuelles,
-          art. 6.1.b du RGPD). Elles transitent par Web3Forms jusqu&apos;à notre
+          art. 6.1.b du RGPD). Elles transitent par Web3Forms jusqu&apos;à ma
           boîte email et sont conservées 3 ans après le dernier contact. Aucun
           spam, aucune liste tierce. Vos droits et le détail du traitement :{" "}
           <a
@@ -310,7 +305,7 @@ function Field({
 }) {
   return (
     <label className="flex flex-col gap-2">
-      <span className="mono-label">{label}</span>
+      <span className="small-label">{label}</span>
       <input
         id={id}
         name={id}
@@ -353,7 +348,7 @@ function Select({
 }) {
   return (
     <label className="flex flex-col gap-2">
-      <span className="mono-label">{label}</span>
+      <span className="small-label">{label}</span>
       <select
         id={id}
         name={id}
@@ -406,7 +401,7 @@ function Textarea({
 }) {
   return (
     <label className="flex flex-col gap-2">
-      <span className="mono-label">{label}</span>
+      <span className="small-label">{label}</span>
       <textarea
         id={id}
         name={id}

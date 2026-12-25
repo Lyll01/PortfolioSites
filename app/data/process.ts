@@ -10,14 +10,14 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     number: 1,
     title: "Rendez-vous découverte",
-    duration: "30 min · gratuit",
+    duration: "30 min, gratuit",
     description:
-      "On échange sur votre activité, vos objectifs et vos attentes. Je vous propose le pack le plus adapté et un devis transparent — sans engagement.",
+      "On échange sur votre activité, vos objectifs et vos attentes. Je vous propose le pack le plus adapté et un devis détaillé, sans engagement.",
     deliverables: [
       "Visio ou appel téléphonique, partout en France",
       "Brief de votre activité et de vos objectifs",
       "Recommandation du pack adapté",
-      "Devis clair et sans surprise",
+      "Devis détaillé",
     ],
   },
   {
@@ -41,16 +41,16 @@ export const PROCESS_STEPS: ProcessStep[] = [
       "Je conçois la maquette visuelle de votre site, pensée pour votre activité et vos clients. Vous découvrez à quoi ressemblera votre futur site.",
     deliverables: [
       "Direction visuelle proposée",
-      "Première Maquette",
+      "Première maquette",
       "Structure des pages détaillée",
     ],
   },
   {
     number: 4,
     title: "Validation",
-    duration: "selon vos retours",
+    duration: "Selon vos retours",
     description:
-      "Vous validez la maquette. Si quelque chose ne vous convient pas, on ajuste. Le nombre d'allers-retours inclus dépend de votre pack : 2 pour le Starter, 3 pour le Business, défini au devis pour le Sur mesure.",
+      "Vous validez la maquette. Si quelque chose ne vous convient pas, je l'ajuste. Le nombre d'allers-retours inclus dépend de votre pack : 2 pour le Starter, 3 pour le Business, défini au devis pour le Sur mesure.",
     deliverables: [
       "Présentation détaillée de la maquette",
       "2 à 3 allers-retours inclus selon le pack",

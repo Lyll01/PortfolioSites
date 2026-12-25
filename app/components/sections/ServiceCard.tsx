@@ -33,7 +33,7 @@ export function ServiceCard({
   const ctaText = custom ? "Évaluer mon besoin" : "Choisir";
   const ctaAria = custom
     ? "Évaluer mon besoin pour un projet sur mesure"
-    : `Choisir ${service.title} ${service.italic}`;
+    : `Choisir le ${service.title}`;
 
   return (
     <div
@@ -42,51 +42,43 @@ export function ServiceCard({
       } ${containerStyles}`}
     >
       {featured && (
-        <span className="absolute -top-3 left-8 inline-flex items-center bg-vermillion px-3 py-1 font-mono text-xs uppercase tracking-wider text-cream">
-          Le + populaire
+        <span className="absolute -top-3 left-8 inline-flex items-center bg-vermillion px-3 py-1 text-xs font-medium text-cream">
+          Le plus populaire
         </span>
       )}
 
       {custom && (
-        <span className="absolute -top-3 left-8 inline-flex items-center border border-vermillion bg-ink px-3 py-1 font-mono text-xs uppercase tracking-wider text-vermillion">
+        <span className="absolute -top-3 left-8 inline-flex items-center border border-vermillion bg-ink px-3 py-1 text-xs font-medium text-vermillion">
           Sur devis
         </span>
       )}
 
-      <div className="flex items-baseline justify-between">
-        <span className={`mono-label ${custom ? "!text-cream/60" : ""}`}>
-          {service.number}
-        </span>
-        <span className={`mono-label ${mutedLabel}`}>{service.delay}</span>
-      </div>
-
       <div>
         <h3 className="display text-3xl lg:text-4xl">
-          {service.title}{" "}
-          <em className="italic-display text-vermillion">{service.italic}</em>
+          {service.title}
         </h3>
-        <p className={`mono-label mt-2 ${mutedLabel}`}>{service.tagline}</p>
+        <p className={`small-label mt-2 ${mutedLabel}`}>{service.tagline}</p>
       </div>
 
       <p className={`text-base ${descriptionColor}`}>{service.description}</p>
 
       {!compact && (
-        <ul className={`space-y-2 text-sm ${deliverableColor}`}>
+        <ul
+          className={`list-disc space-y-2 pl-4 text-sm marker:text-vermillion ${deliverableColor}`}
+        >
           {service.deliverables.map((d) => (
-            <li key={d} className="flex gap-2">
-              <span className="text-vermillion">·</span>
-              <span>{d}</span>
-            </li>
+            <li key={d}>{d}</li>
           ))}
         </ul>
       )}
 
       <div
-        className={`mt-auto flex items-end justify-between gap-4 border-t ${divider} pt-6`}
+        className={`mt-auto flex flex-col items-start gap-5 border-t ${divider} pt-6`}
       >
         <div>
-          <p className={`mono-label ${mutedLabel}`}>{priceLabel}</p>
+          <p className={`small-label ${mutedLabel}`}>{priceLabel}</p>
           <p className="font-display text-3xl lg:text-4xl">{service.price}</p>
+          <p className={`small-label mt-1 ${mutedLabel}`}>{service.delay}</p>
         </div>
         <CtaLink
           href={ctaHref}
